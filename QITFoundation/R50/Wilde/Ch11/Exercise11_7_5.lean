@@ -1,7 +1,7 @@
 /-
 BLOCKED: The imported Exercise11_25 theorem supplies the required inequality
 through relative-entropy monotonicity, not the packet's required SSA derivation.
-The wrapper below preserves the exact supplied statement and proof, but does not
+The wrapper below preserves the exact original statement and proof, but does not
 certify that derivation requirement.
 
 Copyright (c) 2026 Dirk Englund and contributors.

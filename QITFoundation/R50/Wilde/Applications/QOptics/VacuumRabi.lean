@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source (qoptics C2, 2026-10-22); Jaynes–Cummings model
+/- Port of the Apache-2.0 Wilde formalization; Jaynes–Cummings model
 (resonant interaction picture `H = g(σ₊ ⊗ a + σ₋ ⊗ a†)`, vacuum Rabi oscillation
 `|e,0⟩ ↦ cos(gt)|e,0⟩ − i sin(gt)|g,1⟩`), Wilde §21.6 / N&C §8.3.5 (amplitude damping with
 `γ = sin²(gt)`). API names checked against the pinned Mathlib source under `.lake/packages/mathlib`. -/
@@ -21,7 +21,7 @@ import QITFoundation.R50.Wilde.Ch24.DegradableSingleLetter
 import QITFoundation.R50.Wilde.Core.Coding.QuantumCapacity
 
 /-!
-# Jaynes–Cummings vacuum Rabi oscillation realises amplitude damping (qoptics C2, 2026-10-22)
+# Jaynes–Cummings vacuum Rabi oscillation realises amplitude damping 
 
 Resonant interaction-picture JC Hamiltonian `H = g(σ₊ ⊗ a + σ₋ ⊗ a†)` with a cavity mode truncated at
 `N+1` photons, propagator `U(t) = exp(−itH)` (a genuine matrix exponential). We derive the vacuum Rabi
@@ -30,7 +30,7 @@ vacuum, evolve, discard the cavity) is `adMat (sin²(gt))` (phase convention `co
 joint state from `|e,0⟩` is pure, that its atom marginal has entropy `h₂(sin²(gt))` (one ebit = `log 2`
 nats at `gt = π/4`), and the capacity converse, with degradability discharged by C1.
 
-Ported from upstream-Wilde `Wilde.Applications.QOptics.VacuumRabi` (Apache-2.0).
+Ported from the Wilde formalization `Wilde.Applications.QOptics.VacuumRabi` (Apache-2.0).
 -/
 
 open AxQM Matrix

@@ -38,7 +38,7 @@ import QITFoundation.R50.Wilde.Core.PTraceQ
 /-!
 # Every channel has a UNITARY dilation with a pure ancilla
 
-Ported from the supplied Apache-2.0 upstream-Wilde source `Wilde/Core/ChannelDilationUnitary.lean`.
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Core/ChannelDilationUnitary.lean`.
 
 `Wilde.Core.exists_stinespring` (`ChannelDilationBetween`) gives every channel a Stinespring
 **isometry** `V : S → S ⊗ Env` with `V† V = 1`. Several rows instead bind the **ancilla-unitary**

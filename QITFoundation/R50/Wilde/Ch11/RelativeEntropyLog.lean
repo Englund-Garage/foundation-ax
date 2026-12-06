@@ -1,5 +1,5 @@
 /- Wilde, Quantum Information Theory, Chapter 11. Operator logarithms without strict positivity.
-Ported from the supplied Apache-2.0 upstream-Wilde packet. -/
+Ported from the Apache-2.0 Wilde formalization. -/
 import QITFoundation.API.Entropy
 import ToMathlib.Analysis.InnerProductSpace.CFC
 import QITFoundation.Mathlib.CFCSpectral

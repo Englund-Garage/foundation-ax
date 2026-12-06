@@ -26,7 +26,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPower
 
 /-! # The block split intertwines the Kraus power with the tensor of its two sub-blocks
 
-Ported from upstream-Wilde `Wilde/Core/Coding/TensorPowerSplit.lean` (Apache-2.0); Wilde, *Quantum
+Ported from the Wilde formalization `Wilde/Core/Coding/TensorPowerSplit.lean` (Apache-2.0); Wilde, *Quantum
 Information Theory*, Part V (memoryless `n`-use channels), N&C §2.1.7 (tensor products of operators)
 and Theorem 8.1 (operator-sum representation).
 

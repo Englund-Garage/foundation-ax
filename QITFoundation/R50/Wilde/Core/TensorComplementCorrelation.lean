@@ -18,7 +18,7 @@ import AxQM.Postulates.Composite
 
 /-!
 Product-state transport by the factor swap.
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 -/
 
 namespace Wilde.Core

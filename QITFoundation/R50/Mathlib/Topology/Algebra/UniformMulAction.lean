@@ -4,7 +4,7 @@ universe u v
 
 variable (M : Type u) (X : Type v) [UniformSpace X] [SMul M X]
 
-/-- Name-compatibility alias (orchestrator-reviewed): NOT an instance; upstream already provides
+/-- Name-compatibility alias: NOT an instance; upstream already provides
 `UniformContinuousConstSMul.instContinuousConstSMul`, so adding a duplicate instance is avoided. -/
 @[to_additive]
 def UniformContinuousConstSMul.to_continuousConstSMul

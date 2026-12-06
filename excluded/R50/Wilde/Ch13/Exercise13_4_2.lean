@@ -1,5 +1,5 @@
 /- Wilde, Quantum Information Theory (2nd ed.), Exercise 13.4.2.
-Entropy comparison via the binary symmetric channel. Port of supplied Apache-2.0 source. -/
+Entropy comparison via the binary symmetric channel. Port of the Apache-2.0 Wilde formalization. -/
 import QITFoundation.R50.Mathlib.Algebra.Algebra.Defs
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs
 import QITFoundation.R50.Mathlib.Topology.Algebra.UniformMulAction

@@ -30,7 +30,7 @@ import QITFoundation.API.Entropy
 
 /-! # Dilation commutes with renaming the reference
 
-Ported from the Apache-2.0 upstream-Wilde source supplied in the lane packet.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 The state-level transport identity implies entropy invariance for reference purification.
 -/
 

@@ -39,7 +39,7 @@ import Mathlib.Analysis.Subadditive
 /-!
 # The regularised coherent information exists (Wilde §24.3, the limit in Theorem 24.3.1)
 
-Ported from upstream-Wilde `Wilde/Ch24/RegularizedCoherentInfo.lean` (Apache-2.0); Wilde, *Quantum
+Ported from the Wilde formalization `Wilde/Ch24/RegularizedCoherentInfo.lean` (Apache-2.0); Wilde, *Quantum
 Information Theory* (2nd ed.), Theorem 24.3.1, which defines
 `Q_reg(N) ≡ lim_{k→∞} (1/k) Q(N^{⊗k})` and asserts the limit. This file proves it exists, from
 Chapter 13's superadditivity (`Wilde.Ch13.theorem13_5_1_ge`) and Fekete's lemma

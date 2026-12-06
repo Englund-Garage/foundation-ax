@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde source (Apache-2.0).
+/- Port of the Apache-2.0 formalization of Wilde's text by the same author.
 Wilde, Quantum Information Theory, 2nd ed., Exercise 24.7.1.
 This establishes coherent information in nats, not quantum capacity.
 The converse uses Z-twirl absorption and the Chapter 13 entropy bound. -/

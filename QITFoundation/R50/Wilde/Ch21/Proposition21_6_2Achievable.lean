@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source; Wilde QIT §21.6.
+/- Port of the Apache-2.0 Wilde formalization; Wilde QIT §21.6.
 This module proves the diagonal-input and basis-action identities only; it makes no capacity claim. -/
 import QITFoundation.R50.QA.Postulates.StateSpace
 import ToMathlib.Analysis.InnerProductSpace.OperatorSumChoiKraus

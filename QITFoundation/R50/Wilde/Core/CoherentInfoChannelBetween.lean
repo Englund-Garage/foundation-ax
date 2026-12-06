@@ -7,7 +7,7 @@ import QITFoundation.R50.Wilde.Core.CondEntropyChannelBetween
 /-!
 # Coherent information under a channel between systems
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 Coherent information is negative conditional entropy, so its data-processing
 inequality follows by reversing the conditional-entropy inequality.
 -/

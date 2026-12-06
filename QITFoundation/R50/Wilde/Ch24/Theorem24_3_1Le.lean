@@ -97,7 +97,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelOfMarginal
 /-!
 # Wilde Theorem 24.3.1, the converse half: `C_Q(N) ≤ Q_reg(N)` (§24.5)
 
-Ported from upstream-Wilde `Wilde/Ch24/Theorem24_3_1.lean` (Apache-2.0); Wilde, *Quantum Information
+Ported from the Wilde formalization `Wilde/Ch24/Theorem24_3_1.lean` (Apache-2.0); Wilde, *Quantum Information
 Theory* (2nd ed.), Chapter 24, §24.5 — the CONVERSE half of the quantum capacity theorem.
 
 The route: the code's entanglement fidelity is Wilde's `F_e` of the overall map

@@ -5,7 +5,7 @@ import QITFoundation.R50.QA.Postulates.API.SystemIsoCongrTmul
 
 /-! # Tensor-channel transport and block splits
 
-Ported from upstream-Wilde (Apache-2.0), Chapter 13 support for §13.3.
+Ported from the Wilde formalization (Apache-2.0), Chapter 13 support for §13.3.
 The block split reuses the state-level tensor-power split already in the shared tier.
 -/
 

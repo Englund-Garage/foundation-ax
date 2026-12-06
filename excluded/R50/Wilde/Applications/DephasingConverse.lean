@@ -34,7 +34,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPower
 /-!
 # Dephasing capacity bound
 
-Ported from the supplied upstream-Wilde source (Apache-2.0). Wilde, Quantum Information Theory,
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. Wilde, Quantum Information Theory,
 2nd ed., §24.7 (Exercise 24.7.1) with the converse of Theorem 24.3.1 and Corollary 13.5.1.
 
 The conditional theorem carries an explicit degradability hypothesis. The final

@@ -8,7 +8,7 @@ import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.VonNeumannEntropyMix
 # Channels between quantum systems
 
 The trace-preserving and channel predicates of Wilde Definition 4.4.3,
-ported from the supplied Apache-2.0 Wilde.Core.IsometricExtension source.
+ported from the Apache-2.0 Wilde.Core.IsometricExtension source.
 -/
 
 open AxQM

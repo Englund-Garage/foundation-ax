@@ -13,7 +13,7 @@ import QITFoundation.R50.Wilde.Core.Coding.CapacityBetween
 import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 
 /-! A channel on the right factor, `id_A ⊗ g`, via its complete Kraus family.
-Ported from upstream-Wilde (Apache-2.0); see Nielsen–Chuang §8.2.
+Ported from the Wilde formalization (Apache-2.0); see Nielsen–Chuang §8.2.
 -/
 
 namespace Wilde.Core.Coding

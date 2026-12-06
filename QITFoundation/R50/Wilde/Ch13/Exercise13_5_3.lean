@@ -19,7 +19,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelRegroup
 
 /-! # Wilde Exercise 13.5.3
 Superadditivity of channel coherent information, using a regrouped product pure input.
-Ported from the supplied upstream-Wilde source (Apache-2.0); Wilde, second edition, §13.5.
+Ported from the Apache-2.0 formalization of Wilde's text by the same author; Wilde, second edition, §13.5.
 -/
 
 namespace Wilde.Ch13

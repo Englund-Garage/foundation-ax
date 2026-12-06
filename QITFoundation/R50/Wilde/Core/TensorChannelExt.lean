@@ -29,7 +29,7 @@ every positive operator is a nonnegative multiple of a state (`exists_state_op_o
 (iii) the product operators `mapL A B` span the operators of `S ⊗ T`
 (`TensorProduct.span_range_mapL_eq_top`).
 
-Ported from the supplied upstream-Wilde source `Wilde/Core/TensorChannelExt.lean` (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Core/TensorChannelExt.lean` (Apache-2.0).
 -/
 
 open scoped InnerProductSpace ComplexOrder

@@ -9,7 +9,7 @@ import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.VonNeumannEntropyMix
 
 /-! # The identity is a quantum channel
 
-Ported from upstream-Wilde `Wilde/Core/Coding/Code.lean` (Apache-2.0). Only `isChannel_id` is needed
+Ported from the Wilde formalization `Wilde/Core/Coding/Code.lean` (Apache-2.0). Only `isChannel_id` is needed
 downstream; it is the `IsChannel` witness the code model indexes its one-message non-vacuity code by.
 Nielsen & Chuang, Theorem 8.1: the singleton Kraus family `{1}` is complete (`1† 1 = 1`) and its operator
 sum `ρ ↦ 1 ρ 1†` is the identity.

@@ -13,7 +13,7 @@ import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.OperatorSum
 
 `supp ρ ⊆ supp σ ⇒ supp (∑ KᵢρKᵢ†) ⊆ supp (∑ KᵢσKᵢ†)` for positive `σ`: the hypothesis of the
 support-aware Proposition 11.8.2 at the outputs of a channel (Wilde, *Quantum Information Theory*,
-Theorem 11.9.5). Port of the upstream-Wilde file `Wilde.Core.KrausSupport` onto upstream Mathlib.
+Theorem 11.9.5). Port of the the Wilde formalization file `Wilde.Core.KrausSupport` onto upstream Mathlib.
 -/
 
 open ContinuousLinearMap

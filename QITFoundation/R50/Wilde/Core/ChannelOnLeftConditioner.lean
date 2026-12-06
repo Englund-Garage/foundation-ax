@@ -21,7 +21,7 @@ import QITFoundation.R50.Wilde.Core.Coding.CongrChannel
 /-!
 # Changing the orientation of a channel by swapping factors
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The channel on the right is the channel on the left conjugated by swaps.
 Channel uniqueness extends the product-state calculation to entangled inputs.
 The swap identity allows independent universes for the reference and system.

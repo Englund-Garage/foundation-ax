@@ -17,7 +17,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPower
 
 /-! # Entanglement fidelity of a quantum code
 
-Ported from upstream-Wilde (Apache-2.0). The input state remains a parameter:
+Ported from the Wilde formalization (Apache-2.0). The input state remains a parameter:
 this definition makes no choice of capacity criterion. The overall channel's
 Kraus family is selected classically, and fidelity is the sum of squared trace
 norms from Nielsen and Chuang Eq. (9.135). No independence-of-choice theorem

@@ -1367,12 +1367,15 @@ namespace BeamLadder
 open EntropyPhotonNumber QuantumTrace Annihilation TensorLp
 variable {n : ℕ} {I : Type*}
 
+set_option maxHeartbeats 1000000 in
 theorem gain_inverse_apply (j : Fin n) (u : Bool) (x : FockSpace n) :
     inverseWeight 2 (gain j u x)=
       if u then creationSandwich 0 3 (by omega) j x else sandwich 0 3 (by omega) j x := by
   cases u
-  · exact congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T x) (sandwich_factor 2 3 (by omega) j).symm
-  · exact congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T x) (creationSandwich_factor 2 3 (by omega) j).symm
+  · rw [if_neg Bool.false_ne_true]
+    exact congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T x) (sandwich_factor 2 3 (by omega) j).symm
+  · rw [if_pos rfl]
+    exact congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T x) (creationSandwich_factor 2 3 (by omega) j).symm
 
 theorem inverse_two_one (x : FockSpace n) : inverseWeight 2 (inverseWeight 1 x)=inverseWeight 3 x :=
   congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T x) (inverseWeight_add 2 1).symm

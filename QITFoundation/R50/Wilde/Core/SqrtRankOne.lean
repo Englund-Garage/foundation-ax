@@ -8,7 +8,7 @@ import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 
 The square root of `|v⟩⟨v|` is `‖v‖⁻¹ • |v⟩⟨v|`, including at zero.
 Proved using the nonnegative square-root characterisation `CFC.sqrt_eq_iff`.
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 -/
 
 open ContinuousLinearMap InnerProductSpace

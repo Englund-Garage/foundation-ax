@@ -4,7 +4,7 @@ import QITFoundation.R50.Wilde.Ch13.Theorem13_5_1
 /-! # Wilde Corollary 13.5.1
 The regularized coherent information of a degradable quantum channel equals its coherent
 information: `Q_reg(N) = Q(N)`.
-Ported from the supplied Apache-2.0 upstream-Wilde source; Wilde, second edition, §13.5.
+Ported from the Apache-2.0 formalization of Wilde's text by the same author; Wilde, second edition, §13.5.
 
 Both halves iterate Theorem 13.5.1 along a presented tensor-power tower. The `≥` half
 (superadditivity) holds for arbitrary channels and carries no `IsDegradable`; degradability

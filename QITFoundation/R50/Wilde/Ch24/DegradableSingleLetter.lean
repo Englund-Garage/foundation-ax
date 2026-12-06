@@ -1,5 +1,5 @@
 /-
-Ported from upstream-Wilde (Apache-2.0), Wilde, Quantum Information Theory,
+Ported from the Wilde formalization (Apache-2.0), Wilde, Quantum Information Theory,
 2nd ed., Chapters 13 and 24. Single-letter converse for degradable channels.
 The capacity uses the maximally-mixed-state fidelity criterion of the coding API.
 This proves only the converse, not the direct coding theorem or capacity equality.

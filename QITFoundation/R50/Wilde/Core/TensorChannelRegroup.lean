@@ -19,7 +19,7 @@ import Mathlib.Analysis.InnerProductSpace.Adjoint
 /-!
 # Tensor channel regrouping
 
-Ported from the supplied upstream-Wilde source (Apache-2.0). Separate linearity extends the
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. Separate linearity extends the
 four-factor product calculation to arbitrary states in two stages (Wilde, §13.4).
 -/
 

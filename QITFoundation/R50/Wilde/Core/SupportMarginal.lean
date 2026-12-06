@@ -30,7 +30,7 @@ import QITFoundation.Mathlib.DensityOperatorOps
 branch is the case this dissolves). Proof: decompose `u = ∑ᵢ bᵢ ⊗ uᵢ`; `(1 ⊗ T) u = 0` kills each
 `T uᵢ`; `⟪uᵢ, T uᵢ⟫ = 0` forces `re ⟪bₖ ⊗ uᵢ, ω (bₖ ⊗ uᵢ)⟫ = 0` for every `k`
 (`IsPositive.re_inner_tmul_eq_zero_of_inner_partialTraceLeft_eq_zero`), so each block is in `ker ω`.
-Ported from upstream-Wilde (Apache-2.0); Wilde, *Quantum Information Theory*, Def. 11.8.1 and §11.8.
+Ported from the Wilde formalization (Apache-2.0); Wilde, *Quantum Information Theory*, Def. 11.8.1 and §11.8.
 -/
 
 open scoped TensorProduct InnerProductSpace

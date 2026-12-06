@@ -13,7 +13,7 @@ import Mathlib.LinearAlgebra.Matrix.Hermitian
 import Mathlib.Data.Complex.Basic
 
 /-! Concrete environment vectors and dilation for qubit dephasing.
-Ported from the supplied upstream-Wilde source (Apache-2.0). -/
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. -/
 namespace Wilde.Applications
 open AxQM ContinuousLinearMap InnerProductSpace
 open scoped TensorProduct

@@ -90,13 +90,13 @@ end generic
 
 /-- The product computational basis vector `⨂ᵢ |k i⟩` of `qubit^⊗n`. -/
 def prodVec (n : ℕ) (k : Fin n → Fin 2) : (qubit ^⊗ₛ n).space :=
-  HilbertTensor.tprod ℂ fun i => qb (k i)
+  PiTensorProduct.tprod ℂ fun i => qb (k i)
 
 theorem orthonormal_prodVec (n : ℕ) : Orthonormal ℂ (prodVec n) := by
   rw [orthonormal_iff_ite]
   intro k l
   simp only [prodVec]
-  erw [HilbertTensor.inner_tprod]
+  erw [PiTensorProduct.inner_tprod_tprod]
   simp_rw [orthonormal_iff_ite.1 qb.orthonormal]
   by_cases h : k = l
   · subst h; simp
@@ -117,14 +117,14 @@ def prodBasis (n : ℕ) : OrthonormalBasis (Fin n → Fin 2) ℂ (qubit ^⊗ₛ 
       (by rw [finrank_tensorPow_qubit]; simp)).ge
 
 theorem prodBasis_apply (n : ℕ) (k : Fin n → Fin 2) : prodBasis n k = prodVec n k := by
-  simp [prodBasis]
+  rw [prodBasis, OrthonormalBasis.coe_mk]
 
 theorem matOf_krausPow (γ ν : ℝ) (n : ℕ) (r : Fin n → Fin 4) :
     matOf (prodBasis n) (krausPow (kraus γ ν) n r) = Mat.tensorKraus γ ν n r := by
   ext k l
   rw [matOf_apply, prodBasis_apply, prodBasis_apply]
   simp only [krausPow, prodVec]
-  erw [mapCLM_tprod, HilbertTensor.inner_tprod]
+  erw [mapCLM_tprod, PiTensorProduct.inner_tprod_tprod]
   simp only [Mat.tensorKraus, Mat.kraus]
   exact Finset.prod_congr rfl fun i _ => ent_toQ (krausMat γ ν (r i)) (k i) (l i)
 

@@ -3,7 +3,7 @@ import QITFoundation.R50.Wilde.Ch13.Exercise13_5_4
 
 /-! # Wilde Theorem 13.5.1
 Additivity of coherent information for degradable quantum channels.
-Ported from the supplied Apache-2.0 upstream-Wilde source; Wilde, second edition, §13.5.
+Ported from the Apache-2.0 formalization of Wilde's text by the same author; Wilde, second edition, §13.5.
 The lower bound holds for arbitrary channels; degradability enters only in the upper bound.
 -/
 

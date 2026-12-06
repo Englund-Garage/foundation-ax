@@ -35,7 +35,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelExt
 /-!
 # Tensor channel dilation
 
-Ported from the supplied upstream-Wilde source (Apache-2.0). Adjoining an ancilla, conjugating,
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. Adjoining an ancilla, conjugating,
 and tracing out are linear operations. Product-state agreement therefore determines the
 extension on all states, including entangled states (N&C §8.2.3; Wilde §5.2).
 -/

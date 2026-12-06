@@ -12,7 +12,7 @@ import QITFoundation.Mathlib.DensityOperatorOps
 import QITFoundation.R50.Wilde.Core.Coding.CapacityBetween
 import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 
-/-! A channel acting on one factor of a bipartite state, `f ⊗ id_B`, ported from upstream-Wilde
+/-! A channel acting on one factor of a bipartite state, `f ⊗ id_B`, ported from the Wilde formalization
 (Apache-2.0).
 
 Entanglement-assisted coding (Wilde §21.1–21.2) sends Alice's half of a shared, typically

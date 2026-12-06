@@ -1,5 +1,5 @@
 /-
-Hadamard presentations and degradability, ported from upstream-Wilde (Apache-2.0).
+Hadamard presentations and degradability, ported from the Wilde formalization (Apache-2.0).
 Wilde, Quantum Information Theory, §5.2 and §20.4.1.
 -/
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs

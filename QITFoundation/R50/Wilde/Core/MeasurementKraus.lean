@@ -9,7 +9,7 @@ import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.TensorProduct
 /-!
 # Measurement channels as Kraus families
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The operators write the measurement outcome into the first tensor factor,
 leaving the second factor untouched; see Wilde §11.9.3 and Theorem 11.8.1.
 -/

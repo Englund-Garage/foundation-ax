@@ -2,7 +2,7 @@ import QITFoundation.R50.Wilde.Core.Coding.ChannelOnLeft
 import QITFoundation.R50.Wilde.Core.Coding.ChannelOnRight
 import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 
-/-! The tensor product of two channels, as a construction. Ported from upstream-Wilde (Apache-2.0);
+/-! The tensor product of two channels, as a construction. Ported from the Wilde formalization (Apache-2.0);
 see Nielsen–Chuang §8.2.
 
 Elsewhere the tensor of two channels is a hypothesis (`IsTensorChannel N M NM`: a supplied `NM`

@@ -24,7 +24,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPowerSplit
 import QITFoundation.R50.Wilde.Core.TensorComplementCorrelation
 
 /-! # Tower-to-block bridge
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 Wilde, Quantum Information Theory, Chapter 13, §13.4: identify the iterated
 register with the symmetric block and transport its memoryless channel.
 -/

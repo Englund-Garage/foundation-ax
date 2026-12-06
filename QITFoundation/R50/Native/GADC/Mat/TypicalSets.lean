@@ -34,7 +34,6 @@ theorem iid_split_sum (q : α → ℝ) (n : ℕ) (f : (Fin (n+1) → α) → ℝ
     (fun x ↦ iidWeight q (n+1) x*f x)]
   simp only [Fintype.sum_prod_type,Fin.consEquiv_apply,iidWeight,Fin.prod_univ_succ,
     Fin.cons_zero,Fin.cons_succ]
-  rfl
 
 omit [Fintype α] in
 theorem iidSum_cons (f : α → ℝ) (n : ℕ) (a : α) (x : Fin n → α) :

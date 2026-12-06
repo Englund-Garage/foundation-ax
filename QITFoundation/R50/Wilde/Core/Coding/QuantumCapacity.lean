@@ -23,7 +23,7 @@ import QITFoundation.R50.Wilde.Core.Coding.QuantumFidelity
 
 /-! # Achievable rates and the quantum capacity
 
-Ported from upstream-Wilde (Apache-2.0). A rate `R` (nats per channel use) is achievable when a family of
+Ported from the Wilde formalization (Apache-2.0). A rate `R` (nats per channel use) is achievable when a family of
 quantum codes, protecting systems of dimension growing like `exp (R m)`, has entanglement fidelity at
 the maximally mixed state tending to `1`; the quantum capacity is the supremum of the achievable
 rates (Wilde, Quantum Information Theory, Ch. 24).

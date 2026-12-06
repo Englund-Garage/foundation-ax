@@ -25,7 +25,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPowerSplit
 
 /-! # Transport of a state map along a system isomorphism, and the block tower at level one
 
-Ported from upstream-Wilde `Wilde/Core/Coding/ChannelTransport.lean` (Apache-2.0); Wilde, *Quantum
+Ported from the Wilde formalization `Wilde/Core/Coding/ChannelTransport.lean` (Apache-2.0); Wilde, *Quantum
 Information Theory*, §4.6.3 (isometric and unitary channels), Definition 11.5.1 and Property 11.1.5
 (coherent information, isometric invariance of the entropy), Part V (memoryless `n`-use channels).
 

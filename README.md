@@ -23,9 +23,10 @@ formalizations:
   tensor powers) used by the Wilde layer.
 - **R50/Mathlib/**: supporting operator-theory lemmas (relative-entropy monotonicity, tensor
   products of Hilbert spaces, ...).
-- **R50/Native/**: the photon-number (Fock) layer with the entropy photon-number inequality, the
-  generalized amplitude-damping channel (classical capacity `C = χ`), and the channel-coding
-  statement layer (classical capacity, HSW converse).
+- **R50/Native/**: the photon-number (Fock) layer (number basis, entropy, thermal states, beam
+  splitter, generators, Herglotz representation; the entropy photon-number inequality itself is
+  excluded from v0.2.0), the generalized amplitude-damping channel (classical capacity `C = χ`), and
+  the channel-coding statement layer (classical capacity, HSW converse).
 
 ## Guarantees
 
@@ -60,7 +61,7 @@ rev = "v0.2.0"
 
 v0.2.0 adds the Wilde, Nielsen & Chuang, supporting-Mathlib and Native layers, ported to
 AxQMLib and Lean v4.36.0. One statement is open (the HSW direct part,
-`Native.channelHolevo_le_classicalCapacity`); see `SORRY_BOUNTIES.md`. EXCLUDED_NOTE
+`Native.channelHolevo_le_classicalCapacity`); see `SORRY_BOUNTIES.md`. Sixteen files (the dephasing-channel exercises and the Fock entropy photon-number inequality ladder, with their dependents) are not built in v0.2.0; they are listed in `excluded/README.md`.
 
 ## Licence
 

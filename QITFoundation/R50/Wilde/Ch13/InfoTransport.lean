@@ -22,7 +22,7 @@ import QITFoundation.R50.Wilde.Core.Coding.ChannelTransport
 
 /-! # Invariance of the channel coherent information under transport along `e ⊗ e`
 
-Ported from upstream-Wilde `Wilde/Ch13/InfoTransport.lean` (Apache-2.0); Wilde, *Quantum Information
+Ported from the Wilde formalization `Wilde/Ch13/InfoTransport.lean` (Apache-2.0); Wilde, *Quantum Information
 Theory* (2nd ed.), Definition 13.5.1 (channel coherent information `Q(N)`) and Definition 11.5.1
 (coherent information of a state).
 

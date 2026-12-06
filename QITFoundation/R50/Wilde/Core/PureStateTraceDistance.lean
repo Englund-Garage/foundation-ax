@@ -23,7 +23,7 @@ import AxQM.Postulates.API.Mixture
 import AxQM.Postulates.API.TraceDistance
 
 /-! Pure-state Fuchs–van de Graaf upper bound, ported from the supplied Apache-2.0
-upstream-Wilde source. Trace distance uses the normalized convention of N&C §9.2.1.
+the Wilde formalization source. Trace distance uses the normalized convention of N&C §9.2.1.
 The rank-two Schatten comparison avoids any ambient-dimension factor. -/
 
 namespace Wilde.Core

@@ -17,7 +17,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelOf
 import QITFoundation.R50.Wilde.Core.TensorComplementary
 
 /-! Tensor products and tensor powers of degradable channels.
-Ported from upstream-Wilde (Apache-2.0), following Wilde, Quantum Information
+Ported from the Wilde formalization (Apache-2.0), following Wilde, Quantum Information
 Theory (2nd ed.), Chapter 13, §13.5.
 -/
 

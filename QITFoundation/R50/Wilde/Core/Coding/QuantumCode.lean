@@ -11,7 +11,7 @@ import QITFoundation.R50.Wilde.Core.Coding.TensorPower
 
 /-! # Quantum codes and their overall channels
 
-Ported from upstream-Wilde (Apache-2.0). A quantum code encodes a protected system into
+Ported from the Wilde formalization (Apache-2.0). A quantum code encodes a protected system into
 an n-use channel block and decodes back (Wilde, Quantum Information Theory, Part V).
 -/
 

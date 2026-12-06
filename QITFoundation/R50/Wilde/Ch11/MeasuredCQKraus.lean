@@ -39,7 +39,7 @@ cancels the post-measurement normalisation, and a zero-probability outcome contr
 sides (`eq_zero_of_re_trace_eq_zero'`). Wilde, *Quantum Information Theory* (2nd ed.), Theorem
 11.9.5, lemma (ii); Nielsen & Chuang §2.4.1 (post-measurement state `Mₓ ρ Mₓ† / p(x)`).
 
-Ported from the supplied upstream-Wilde source `Wilde/Ch11/MeasuredCQKraus.lean` (Apache-2.0). On this
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Ch11/MeasuredCQKraus.lean` (Apache-2.0). On this
 substrate `ContinuousLinearMap.postState` normalises by the complex trace `tr(Nₓ† Nₓ ρ)⁻¹` rather
 than by the real Born weight, so the cancellation goes through `R50Aux.trace_onLeft_eq_bornProb`
 (`tr(Nₓ† Nₓ ρ) = p(x)` as a complex number, for `Nₓ = Mₓ ⊗ 1`).

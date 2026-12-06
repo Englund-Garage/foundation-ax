@@ -1,7 +1,7 @@
 /-
 Copyright (c) 2026 Dirk Englund and contributors.
 Released under MIT license as described in the file LICENSE.
-Ported from upstream-Wilde `Wilde/Ch11/Exercise11_9_8.lean` (Apache-2.0, ours) onto the QITFoundation
+Ported from the Wilde formalization `Wilde/Ch11/Exercise11_9_8.lean` (Apache-2.0, ours) onto the QITFoundation
 postulate layer and upstream Mathlib.
 -/
 import QITFoundation.API.Entropy

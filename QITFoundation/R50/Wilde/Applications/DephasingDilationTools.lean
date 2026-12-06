@@ -11,7 +11,7 @@ import QITFoundation.R50.Wilde.Core.ChannelDilationBetween
 import QITFoundation.R50.Wilde.Core.LeftDilation
 import QITFoundation.R50.Wilde.Core.PTraceQ
 
-/-! Diagonal Kraus dilations, ported from upstream-Wilde (Apache-2.0).
+/-! Diagonal Kraus dilations, ported from the Wilde formalization (Apache-2.0).
 The environment prepares the Kraus coefficient vector for each measured system basis state.
 -/
 

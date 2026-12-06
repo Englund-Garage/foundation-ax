@@ -16,7 +16,7 @@ on the LEFT. This file is that dilation at the LinearMap tier, with the four ide
 Theorem 11.9.5 uses: `restrictLeft b k ∘ V = Vₖ`, `V†V = ∑ Vₖ†Vₖ`, `V†(1 ⊗ Y)V = ∑ Vₖ†YVₖ`,
 `Tr_Z[VρV†] = ∑ VₖρVₖ†`, hence `V†(1 ⊗ Tr_Z[VρV†])V = ∑ₖ∑ₗ (Vₖ†Vₗ)ρ(Vₖ†Vₗ)†`.
 
-Ported from upstream-Wilde (Apache-2.0) for the R50 rebuild of ax-foundations; `adjoint_tensorMap` is
+Ported from an Apache-2.0 formalization of Wilde's text by the same author; `adjoint_tensorMap` is
 upstream Mathlib's `TensorProduct.adjoint_map` specialised to endomorphisms.
 -/
 

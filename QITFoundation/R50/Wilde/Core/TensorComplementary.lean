@@ -36,7 +36,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelRegroup
 /-!
 # Complementary channels of tensor products
 
-Ported from the supplied upstream-Wilde source (Apache-2.0). Two unitary dilations
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. Two unitary dilations
 are tensored and regrouped into system and environment factors. Linearity on
 operators extends the product-state identities to all states (Wilde §13.5;
 Nielsen and Chuang §8.2.3).

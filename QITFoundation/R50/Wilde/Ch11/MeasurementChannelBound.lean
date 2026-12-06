@@ -12,7 +12,7 @@ import QITFoundation.R50.Wilde.Core.MeasurementKraus
 import QITFoundation.R50.Wilde.Core.PartialTraceCyclic
 
 /-! The operator inequality and measurement-channel bound of Wilde, Theorem 11.9.5.
-Port of the supplied Apache-2.0 upstream-Wilde source. -/
+Port of the Apache-2.0 formalization of Wilde's text by the same author. -/
 
 open ContinuousLinearMap InnerProductSpace
 open scoped TensorProduct InnerProductSpace

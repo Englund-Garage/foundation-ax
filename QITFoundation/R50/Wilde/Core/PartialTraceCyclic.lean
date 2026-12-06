@@ -7,7 +7,7 @@ import Mathlib.Analysis.InnerProductSpace.Spectrum
 import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-! Partial-trace cyclicity on the traced factor, positivity, and the sandwich bound.
-Port of the supplied Apache-2.0 upstream-Wilde source, for Wilde Theorem 11.9.5. -/
+Port of the Apache-2.0 formalization of Wilde's text by the same author, for Wilde Theorem 11.9.5. -/
 
 open scoped TensorProduct InnerProductSpace
 namespace LinearMap

@@ -19,7 +19,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelDilation
 /-!
 # The dilation and its environment map, as linear maps on operators
 
-Ported from the supplied upstream-Wilde source (Apache-2.0). `dilationSuperOf` is the superoperator of
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. `dilationSuperOf` is the superoperator of
 the plain dilation `State.dilatedChannel ρ U ω = Tr_C (U (ρ ⊗ ω) U†)`: adjoin the pure ancilla,
 conjugate by `U`, trace the ancilla out. `dilationEnvSuperOf` is the same composite with the
 partial trace taken over the system instead, giving the environment marginal. Both are composed

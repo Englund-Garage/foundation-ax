@@ -4,7 +4,7 @@ import QITFoundation.R50.Wilde.Applications.QOptics.BeamSplitter
 /-!
 # Hong–Ou–Mandel interference from the beam-splitter exponential
 
-Port of the supplied upstream-Wilde Apache-2.0 source. On modes truncated at `N+2`,
+Port of the Apache-2.0 Wilde formalization. On modes truncated at `N+2`,
 the two-photon action follows from eigenvectors of the beam-splitter generator.
 At the balanced splitter the coincidence amplitude vanishes.
 -/

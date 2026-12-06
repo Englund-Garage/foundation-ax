@@ -33,7 +33,7 @@ import QITFoundation.R50.Wilde.Core.DilatedChannelRename
 
 /-! # Purification rotation
 
-Ported from the Apache-2.0 upstream-Wilde source supplied in the lane packet.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 Equal-reference purification uniqueness and local-unitary invariance transport
 coherent information from the canonical purification to any purification.
 -/

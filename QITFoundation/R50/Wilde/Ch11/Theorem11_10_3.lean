@@ -57,7 +57,7 @@ import QITFoundation.R50.Wilde.Core.StateNormalise
 > Let `ρ_AB, σ_AB ∈ D(H_A ⊗ H_B)` with `½‖ρ_AB − σ_AB‖₁ ≤ ε`, `ε ∈ [0, 1]`. Then
 > `|H(A|B)_ρ − H(A|B)_σ| ≤ 2ε log dim(H_A) + g₂(ε)`, `g₂(ε) ≡ (ε + 1) log₂(ε + 1) − ε log₂ ε`.
 
-Ported from upstream-Wilde `Wilde/Ch11/Theorem11_10_3.lean` (Apache-2.0). Only the general-state clause
+Ported from the Wilde formalization `Wilde/Ch11/Theorem11_10_3.lean` (Apache-2.0). Only the general-state clause
 is here; the source does not prove the classical–quantum clauses either.
 
 ## What is proved, and in which units

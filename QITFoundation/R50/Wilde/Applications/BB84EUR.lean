@@ -71,7 +71,7 @@ import QITFoundation.R50.Wilde.Core.SqrtRankOne
 /-!
 # BB84 uncertainty and entanglement bounds
 
-Ported from the supplied upstream-Wilde source `Wilde/Applications/BB84EUR.lean` (Apache-2.0) for the R50
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Applications/BB84EUR.lean` (Apache-2.0) for the R50
 rebuild. Wilde, *Quantum Information Theory* (2nd ed.): Theorem 11.9.5 (uncertainty principle with
 quantum memory), Exercise 11.5.3 (duality of conditional entropy), Exercise 11.9.5 (separable states
 have nonnegative conditional entropy), the Holevo bound (Nielsen & Chuang Problem 12.1) and the

@@ -30,7 +30,7 @@ import QITFoundation.R50.Wilde.Core.PureStateTraceDistance
 
 /-! # Partial-trace contraction and the general-state fidelity upper bound
 
-Ported from the supplied Apache-2.0 upstream-Wilde source. Positivity and trace preservation
+Ported from the Apache-2.0 formalization of Wilde's text by the same author. Positivity and trace preservation
 (N&C Theorem 9.2) give contraction; optimal purifications then give Wilde Theorem 9.3.1.
 -/
 

@@ -5,7 +5,7 @@ import QITFoundation.R50.Wilde.Applications.QOptics.HOM
 
 /-!
 # QuREBB Protocol A: single-click heralded spin state
-Port of the supplied upstream-Wilde source (Apache-2.0). Ideal π-pulse emission,
+Port of the Apache-2.0 formalization of Wilde's text by the same author. Ideal π-pulse emission,
 photon loss, balanced mixing, and threshold detection are treated at matrix level.
 Source model: QuREBB, arXiv:2310.19878, Sec. VII / Table 1.
 -/

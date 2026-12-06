@@ -18,7 +18,7 @@ import QITFoundation.R50.Wilde.Ch11.Theorem11_10_3
 flipped inside the absolute value — `exact`, in nats (`g2` = Wilde's `g₂` with the natural logarithm, the tree's
 convention).
 
-Ported from upstream-Wilde `Wilde/Ch11/Exercise11_10_1.lean` (Apache-2.0). The source's non-vacuity remark points at
+Ported from the Wilde formalization `Wilde/Ch11/Exercise11_10_1.lean` (Apache-2.0). The source's non-vacuity remark points at
 Theorem 11.10.3's witness pair (`afw_witness`), which the R50 port of that module does not carry.
 -/
 

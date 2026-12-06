@@ -641,6 +641,7 @@ theorem expectation_affine {σ τ : FState n} (Y : WeightedColumns σ) (Z : Weig
       (hx.mul_left c).add (hy.mul_left d))
 end WeightedColumns
 
+set_option maxHeartbeats 1000000 in
 theorem physical_rawSlice_expectation {n : ℕ} (η : ℝ) (hη : η ∈ Set.Icc 0 1)
     (ρ σ τ : FState n) (hτ : IsBSOutput η ρ σ τ)
     (X : WeightedColumns ρ) (Y : WeightedColumns σ) (T : WeightedColumns τ)
@@ -669,9 +670,7 @@ theorem physical_rawSlice_expectation {n : ℕ} (η : ℝ) (hη : η ∈ Set.Icc
     calc
       _ = CrossEnsemble.pairing U U (liftLeft Z) := by
         unfold CrossEnsemble.pairing
-        congr 1
-        funext ij
-        exact conjugate_inner η hη Z _ _
+        exact tsum_congr fun ij => conjugate_inner η hη Z _ _
       _ = _ := (pairing_liftLeft U U hu hu Z).trans hp
   constructor
   · rw [← hpair]

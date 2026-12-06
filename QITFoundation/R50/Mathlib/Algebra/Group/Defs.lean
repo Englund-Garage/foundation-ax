@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Group.Defs
 
 /-!
-Compatibility names for natural powers (orchestrator-reviewed).
+Compatibility names for natural powers.
 
 The reference (fork) environment exposes `Monoid.npow` / `Monoid.toPow` as structure members; in
 upstream Mathlib v4.34.1 `Monoid` inherits its power from `NPow` (`Monoid.toNPow`, `Monoid.Pow`).

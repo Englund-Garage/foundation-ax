@@ -22,7 +22,7 @@ The map `x ↦ x ⊗ ψ` appends a fixed pure ancilla. Its adjoint composed with
 itself is the identity, and its conjugation action appends the corresponding
 rank-one density operator (Nielsen & Chuang §2.4.2).
 
-Ported from the supplied Apache-2.0 Wilde.Core.AppendVec source.
+Ported from the Apache-2.0 Wilde.Core.AppendVec source.
 -/
 
 open AxQM ContinuousLinearMap

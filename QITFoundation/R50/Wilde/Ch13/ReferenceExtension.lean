@@ -10,7 +10,7 @@ import QITFoundation.R50.Wilde.Ch13.Theorem13_3_1
 import QITFoundation.R50.Wilde.Core.TensorChannelRef
 
 /-! Identity reference extensions as inhabitants of the Chapter 13 tensor-channel
-predicate. Ported from the supplied upstream-Wilde source (Apache-2.0). -/
+predicate. Ported from the Apache-2.0 formalization of Wilde's text by the same author. -/
 
 namespace Wilde.Ch13
 

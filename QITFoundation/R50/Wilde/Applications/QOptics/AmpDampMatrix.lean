@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source (qoptics C1, 2026-10-22); Wilde §21.6 / N&C §8.3.5
+/- Port of the Apache-2.0 Wilde formalization; Wilde §21.6 / N&C §8.3.5
 (amplitude damping, operation elements `E₀ = diag(1, √(1-γ))`, `E₁ = √γ |0⟩⟨1|`). -/
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs
 import QITFoundation.R50.Mathlib.Data.ENNReal.Basic
@@ -12,7 +12,7 @@ import QITFoundation.R50.Wilde.Ch21.AmplitudeDampingChannel
 import QITFoundation.R50.Wilde.Ch24.AmpDampAntidegradable
 
 /-!
-# Amplitude damping in the computational basis (qoptics C1, 2026-10-22)
+# Amplitude damping in the computational basis 
 
 `mat f` is the matrix of a qubit operator in `Wilde.Ch21.qb`. We prove that the matrix of
 `Wilde.Ch21.ampDampState γ ρ` is `adMat γ (mat ρ)` with the Kraus pair `K₀ = diag(1, √(1−γ))`,

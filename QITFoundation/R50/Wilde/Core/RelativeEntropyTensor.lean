@@ -17,7 +17,7 @@ import QITFoundation.Mathlib.DensityOperatorOps
 
 The defining trace identity for the right marginal, used in step S3 of
 Wilde's Proposition 19.2.1 (Quantum Information Theory, second edition).
-Ported from upstream-Wilde (Apache-2.0).
+Ported from the Wilde formalization (Apache-2.0).
 -/
 
 namespace Wilde.Core

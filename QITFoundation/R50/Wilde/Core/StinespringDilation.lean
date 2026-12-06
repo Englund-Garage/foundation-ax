@@ -27,7 +27,7 @@ this file supplies the **converse**:
 * `partialTraceRight_conj_dilationOf` — discarding the environment returns the Kraus sum,
   `Tr_F (V ρ V†) = ∑ₖ Eₖ ρ Eₖ†`.
 
-Ported from upstream-Wilde (Apache-2.0) for the R50 rebuild of ax-foundations (Wilde §5.2, the
+Ported from an Apache-2.0 formalization of Wilde's text by the same author (Wilde §5.2, the
 isometric extension of a channel; N&C §8.2.3). `LinearMap.leftDilation` is the mirror construction
 with the environment on the left.
 -/

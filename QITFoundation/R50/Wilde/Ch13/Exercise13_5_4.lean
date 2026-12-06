@@ -8,7 +8,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelOfMarginal
 import QITFoundation.R50.Wilde.Core.TensorComplementary
 
 /-! Wilde, Quantum Information Theory (2nd ed.), Exercise 13.5.4.
-Ported from the Apache-2.0 upstream-Wilde proof supplied in the lane packet.
+Ported from the Apache-2.0 Wilde formalization.
 Degradability bounds environment mutual information by output mutual information.
 -/
 namespace Wilde.Ch13

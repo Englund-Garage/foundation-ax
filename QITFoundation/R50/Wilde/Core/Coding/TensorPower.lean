@@ -18,7 +18,7 @@ import QITFoundation.Mathlib.DensityOperator
 
 /-! # The n-use channel `E^{⊗n}`, constructed
 
-Ported from upstream-Wilde `Wilde/Core/Coding/TensorPower.lean` (Apache-2.0); Wilde, *Quantum Information
+Ported from the Wilde formalization `Wilde/Core/Coding/TensorPower.lean` (Apache-2.0); Wilde, *Quantum Information
 Theory*, §4.6.3 and Part V (memoryless n-use channels), N&C Theorem 8.1 and Eq. (8.33).
 
 Every `IsChannel` is Kraus-presented (`exists_kraus_of_isChannel`: the operator-sum theorem

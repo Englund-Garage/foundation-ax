@@ -14,7 +14,7 @@ import QITFoundation.R50.Wilde.Core.DensitySpan
 /-!
 # Wilde Exercise 9.5.2 — independence of the Kraus representation
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 Unitary freedom of Kraus operators preserves the squared trace sum. Agreement on density
 operators determines the operator-sum map, so Theorem 9.5.1 applies to any Kraus family.
 -/

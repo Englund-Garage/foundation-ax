@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source. Wilde §21.6, Exercise 21.6.2 (achievability
+/- Port of the Apache-2.0 Wilde formalization. Wilde §21.6, Exercise 21.6.2 (achievability
 half): the entropy computation for the dephasing channel on the Bell input `Φ⁺`.
 
 Chapter 21's `qubitDephasingChannel p` is `ρ ↦ (1 − p/2)ρ + (p/2)ZρZ` and Chapter 13's

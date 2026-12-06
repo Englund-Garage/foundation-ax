@@ -15,7 +15,7 @@ import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.VonNeumannEntropyMix
 import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.OperatorSumReverse
 import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 
-/-! Cross-system Kraus presentations, ported from upstream-Wilde (Apache-2.0).
+/-! Cross-system Kraus presentations, ported from the Wilde formalization (Apache-2.0).
 The operator-sum and trace identities apply to distinct input and output spaces.
 -/
 

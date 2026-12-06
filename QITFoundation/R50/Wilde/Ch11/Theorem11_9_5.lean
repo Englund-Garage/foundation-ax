@@ -70,7 +70,7 @@ one of `Λ`, `Γ` rank one") through `incompat_comm`.
 **Non-vacuity.** Every orthonormal-basis POVM is rank one (`isRankOne_ofOrthonormalBasis`), so
 `theorem11_9_5_ofOrthonormalBasis` applies at every state and every second POVM.
 
-Ported from the supplied upstream-Wilde source `Wilde/Ch11/Theorem11_9_5.lean` (Apache-2.0) for the R50 rebuild.
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Ch11/Theorem11_9_5.lean` (Apache-2.0) for the R50 rebuild.
 The source's qubit witnesses (`theorem11_9_5_qubit_basis`, `regBasis2_isRankOne`, `coarseQubitPOVM`,
 `coarseQubitPOVM_not_rankOne`, `coarseQubitPOVM_pair_not_rankOne`) are not needed by any listed declaration
 and are not ported.

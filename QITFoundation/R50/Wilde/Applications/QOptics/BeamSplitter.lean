@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source (qoptics C1, 2026-10-22); Wilde §5.2 / N&C §7.4.2
+/- Port of the Apache-2.0 Wilde formalization; Wilde §5.2 / N&C §7.4.2
 (beam splitter `U(θ) = exp(θ(a†b − ab†))`, single-photon action `|1,0⟩ ↦ cos θ|1,0⟩ − sin θ|0,1⟩`),
 Wilde §21.6 / N&C §8.3.5 (pure loss on the photon qubit is amplitude damping with `γ = sin²θ`).
 API names checked against the pinned Mathlib source under `.lake/packages/mathlib` (lane rule 6);
@@ -10,7 +10,7 @@ import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import Mathlib.Analysis.SpecialFunctions.Exponential
 
 /-!
-# Truncated bosonic modes, the beam splitter, and pure loss (qoptics C1, 2026-10-22)
+# Truncated bosonic modes, the beam splitter, and pure loss 
 
 Two bosonic modes truncated at `N` photons; annihilation `a|n⟩ = √n|n−1⟩`; beam-splitter unitary
 `U(θ) = exp(θ(a†⊗e − a⊗e†))` (a genuine matrix exponential). We prove the truncated CCR, the

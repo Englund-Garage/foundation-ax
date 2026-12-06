@@ -9,7 +9,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelOfMarginal
 /-!
 # Processing the conditioning system by a channel between systems
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The left marginal is preserved by `id ⊗ g`, while mutual information decreases.
 Thus conditional entropy increases (Wilde §§11.4, 11.6, 11.9).
 -/

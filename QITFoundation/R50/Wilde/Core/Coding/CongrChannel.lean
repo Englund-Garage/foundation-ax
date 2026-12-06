@@ -7,7 +7,7 @@ import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 /-!
 # Relabelling a quantum system is a channel
 
-Ported from upstream-Wilde (Apache-2.0). A system isomorphism acts by unitary
+Ported from the Wilde formalization (Apache-2.0). A system isomorphism acts by unitary
 conjugation, with its isometry as a single Kraus operator. This supplies the
 channel property for re-bracketing in Wilde §25.1; see also N&C §8.2.
 -/

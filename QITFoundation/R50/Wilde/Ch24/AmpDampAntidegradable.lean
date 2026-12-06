@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source; Wilde §24.2 (support for Exercise 24.2.1).
+/- Port of the Apache-2.0 Wilde formalization; Wilde §24.2 (support for Exercise 24.2.1).
 Only the two LinearMap-tier identities the R50 packet lists are provided here: the isometry of the
 Figure-8.13 circuit dilation and the reading of the Kraus sum `krausSumₗ (adKraus γ)` as the
 corpus's `ampDampChannel qb γ`. The State-tier antidegradability statements of the original file

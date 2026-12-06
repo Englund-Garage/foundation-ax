@@ -14,7 +14,7 @@ import QITFoundation.R50.Wilde.Core.StinespringDilation
 /-!
 # Wilde Theorem 11.8.1 — monotonicity of the quantum relative entropy under a channel
 
-Ported from upstream-Wilde (Apache-2.0) for the R50 rebuild of ax-foundations.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 
 **Source passage.** `wilde-ch11-quantum-information-and-entropy.tex:1532–1546 (label)`, the theorem
 `thm-qie:mono-rel-ent`:

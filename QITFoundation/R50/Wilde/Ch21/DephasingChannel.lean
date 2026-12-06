@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source. Wilde §21.6. -/
+/- Port of the Apache-2.0 Wilde formalization. Wilde §21.6. -/
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs
 import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.OperatorSum
 import QITFoundation.R50.Mathlib.Topology.Algebra.UniformMulAction

@@ -1,5 +1,5 @@
 /- Wilde, Exercise 13.4.2: dephasing and its reference extension.
-Port of the supplied upstream-Wilde source (Apache-2.0). -/
+Port of the Apache-2.0 formalization of Wilde's text by the same author. -/
 import QITFoundation.Core
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs
 import ToMathlib.Analysis.InnerProductSpace.OperatorSumCP

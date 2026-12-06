@@ -19,7 +19,7 @@ import Mathlib.LinearAlgebra.TensorProduct.Map
 import QITFoundation.R50.Wilde.Core.IsometricExtension
 
 /-! # Reference ampliation of quantum channels on states
-Ported from the supplied Apache-2.0 Wilde.Core.ChannelAmpliation source.
+Ported from the Apache-2.0 Wilde.Core.ChannelAmpliation source.
 -/
 open AxQM InnerProductSpace ContinuousLinearMap
 open scoped TensorProduct

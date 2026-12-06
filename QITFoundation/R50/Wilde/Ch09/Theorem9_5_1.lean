@@ -28,7 +28,7 @@ import QITFoundation.R50.Wilde.Core.Coding.ChannelTo
 /-!
 # Wilde Theorem 9.5.1 — `F_e = Σ_m |Tr{ρ K^m}|²`
 
-Ported from upstream-Wilde (Apache-2.0). `wilde-ch09-distance-measures.tex:2344–2401`.
+Ported from the Wilde formalization (Apache-2.0). `wilde-ch09-distance-measures.tex:2344–2401`.
 
 ## The book's route, and why this file does not take it
 

@@ -11,7 +11,7 @@ import QITFoundation.R50.Mathlib.Topology.Algebra.UniformMulAction
 import QITFoundation.R50.Mathlib.Analysis.InnerProductSpace.VonNeumannEntropyMixture
 
 /-! Definitions for Wilde, Quantum Information Theory (2nd ed.), §13.3,
-Theorem 13.3.1. Ported from upstream-Wilde (Apache-2.0). -/
+Theorem 13.3.1. Ported from the Wilde formalization (Apache-2.0). -/
 
 namespace Wilde.Ch13
 

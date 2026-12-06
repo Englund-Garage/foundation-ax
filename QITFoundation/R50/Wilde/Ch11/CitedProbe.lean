@@ -22,7 +22,7 @@ import QITFoundation.R50.QA.NC.Ch11.Exercise11_25
 /-!
 # Citation evidence for chapter 11 §11.1 — concavity of the von Neumann entropy
 
-Ported from upstream-Wilde (Apache-2.0). **This file is evidence, not mathematics.** The declaration
+Ported from the Wilde formalization (Apache-2.0). **This file is evidence, not mathematics.** The declaration
 states the item — Wilde's objects, Wilde's hypotheses — and closes it by the upstream name.
 
 | Wilde item | declaration here | upstream | fidelity |

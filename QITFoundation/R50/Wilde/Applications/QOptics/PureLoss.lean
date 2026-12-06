@@ -15,7 +15,7 @@ import QITFoundation.R50.Wilde.Ch24.DegradableSingleLetter
 import QITFoundation.R50.Wilde.Core.Coding.QuantumCapacity
 
 /-!
-# Quantum-capacity converse for the pure-loss photon qubit (qoptics C1 headline, 2026-10-22)
+# Quantum-capacity converse for the pure-loss photon qubit
 
 A beam splitter `U(θ) = exp(θ(a†e − ae†))` with transmissivity `η = cos²θ`, environment in vacuum,
 acting on the single-rail photon qubit, IS Wilde's amplitude-damping channel `AD_{sin²θ}`
@@ -23,7 +23,7 @@ acting on the single-rail photon qubit, IS Wilde's amplitude-damping channel `AD
 degradable (`isDegradable_ampDampState_of_le_half`), so its quantum capacity (Wilde's
 entanglement-fidelity definition) is at most its single-letter coherent information. UPPER BOUND ONLY.
 
-Ported from upstream-Wilde `Wilde.Applications.QOptics.PureLoss` (Apache-2.0).
+Ported from the Wilde formalization `Wilde.Applications.QOptics.PureLoss` (Apache-2.0).
 -/
 
 open AxQM Matrix

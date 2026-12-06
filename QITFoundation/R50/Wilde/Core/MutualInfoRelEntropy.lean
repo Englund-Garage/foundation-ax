@@ -1,4 +1,4 @@
-/- Ported from the supplied Apache-2.0 upstream-Wilde source.
+/- Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The support-restricted logarithm identity includes rank-deficient states. -/
 import AxQM.Postulates.API.RelativeEntropy
 import QITFoundation.Mathlib.Klein

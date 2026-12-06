@@ -30,7 +30,7 @@ Stated for a real `t` rather than for `(trace P)⁻¹` directly: `ℂ` is only p
 the real-scalar companion `IsPositive.smul_real_of_nonneg` is the lemma that applies.
 `trace_eq_ofReal_re_of_isPositive` produces that real `t` from a positive operator.
 
-Ported from the supplied upstream-Wilde source `Wilde/Core/StateNormalise.lean` (Apache-2.0). The proof
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Core/StateNormalise.lean` (Apache-2.0). The proof
 of `trace_eq_ofReal_re_of_isPositive` is new: upstream Mathlib has
 `LinearMap.IsPositive.trace_nonneg` (`0 ≤ tr P` in `ℂ`'s order), so the imaginary part vanishes by
 `Complex.nonneg_iff` and no spectral expansion is needed.

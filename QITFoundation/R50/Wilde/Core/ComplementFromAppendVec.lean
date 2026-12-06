@@ -23,7 +23,7 @@ import QITFoundation.R50.Wilde.Core.PTraceQ
 /-!
 # Environment marginal of an ancilla-append dilation
 
-Ported from the supplied Apache-2.0 Wilde.Core.ComplementFromAppendVec source.
+Ported from the Apache-2.0 Wilde.Core.ComplementFromAppendVec source.
 The evolved state's environment marginal is the left partial trace of the
 isometry-conjugated input (Nielsen & Chuang §2.4.3 and §8.2.3; Wilde §5.2).
 -/

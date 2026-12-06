@@ -1,4 +1,4 @@
-/- Port of the supplied upstream-Wilde Apache-2.0 source (qoptics C1, 2026-10-22); Wilde §13.5 (Definition
+/- Port of the Apache-2.0 Wilde formalization; Wilde §13.5 (Definition
 13.5.2, degradable channels) and §21.6 / N&C §8.3.5 and Exercise 8.20 (amplitude damping and its
 Figure-8.13 circuit dilation). -/
 import QITFoundation.R50.Mathlib.Algebra.Group.Defs
@@ -28,7 +28,7 @@ import QITFoundation.R50.Wilde.Core.Complementary
 import QITFoundation.R50.Wilde.Core.PTraceQ
 
 /-!
-# Amplitude damping is degradable for `γ ≤ 1/2` (qoptics C1, 2026-10-22)
+# Amplitude damping is degradable for `γ ≤ 1/2` 
 
 The State-tier complement of `AD_γ` for EVERY `γ ∈ [0,1]` (the tree had only `γ = 1/2`): the corpus's
 Figure-8.13 circuit dilation at angle `θ` has system marginal `AD_{sin²(θ/2)}` and environment marginal

@@ -4,7 +4,7 @@ import QITFoundation.R50.QA.NC.Ch12.Exercise12_15
 
 /-! # Dilated pure coherent information at an arbitrary reference
 
-Ported from the Apache-2.0 upstream-Wilde source supplied in the lane packet.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 
     I(R⟩B)_{(id_R ⊗ N) φ} = I_c(Tr_R φ, N)      for pure `φ` on `R ⊗ B`, `N` given by `(U, ω)`.
 

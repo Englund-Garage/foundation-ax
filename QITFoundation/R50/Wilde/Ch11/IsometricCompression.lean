@@ -17,7 +17,7 @@ import QITFoundation.R50.Wilde.Ch11.Theorem11_8_1
 /-!
 # Isometric compression of the relative entropy
 
-Ported from upstream-Wilde (Apache-2.0) for the R50 rebuild of ax-foundations.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 
 Wilde's steps A+B of the proof of Theorem 11.9.5 (§11.9.3): for an isometry `V : H → K`,
 `D(ρ ‖ V† X V) ≤ D(V ρ V† ‖ X)` (`quantumRelativeEntropy_adjoint_conj_le`) — Theorem 11.8.1's

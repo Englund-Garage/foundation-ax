@@ -284,7 +284,6 @@ theorem defectVector_mem_centeredSpace (r : ℝ) (hr : 0<r) (p : J → ℝ)
         push_cast
         ring
       · simp only [identityEntry, he, ↓reduceIte, mul_zero]
-    · try simp
   have hh := defectVector_pairing r hr p hp d hd identityEntry (identityEntry_summable r hr p hp hs)
   have he : inner ℂ (defectVector r hr p hp d hd) (identityVector r hr p hp hs)=0 := hh.unique hz
   change inner ℂ (identityVector r hr p hp hs) (defectVector r hr p hp d hd)=0
@@ -426,9 +425,8 @@ theorem entropy_weight_summable (b : HilbertBasis J ℂ (FockSpace n))
         (ContinuousLinearMap.isSelfAdjoint_iff_isSymmetric.mp (inverseWeight_selfAdjoint 2)
           (inverseWeight 1 (x r)) (inverseWeight 3 (x r))).symm
       _ = _ := by
-        refine congrArg _ ?_
-        change (inverseWeight 2 ∘L inverseWeight 1) (x r)=_
-        rw [← inverseWeight_add]
+        refine congrArg (fun v => inner ℂ v (inverseWeight 3 (x r))) ?_
+        exact (congrArg (fun T : FockSpace n →L[ℂ] FockSpace n => T (x r)) (inverseWeight_add 2 1)).symm
   rw [hw, hi, inner_self_eq_norm_sq_to_K, norm_smul, b.orthonormal.norm_eq_one, mul_one,
     Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (Real.sqrt_nonneg _)]
   norm_cast

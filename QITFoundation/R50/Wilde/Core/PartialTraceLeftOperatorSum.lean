@@ -1,6 +1,6 @@
 /-
 The operator-sum representation of the left partial trace of a conjugation.
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The left factor is contracted; no isometry hypothesis on the dilation is needed.
 -/
 import ToMathlib.Analysis.InnerProductSpace.PartialTraceAbstract

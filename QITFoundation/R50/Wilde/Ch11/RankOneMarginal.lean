@@ -59,7 +59,7 @@ mixture of products and has the entropy of the measured cq state `measuredCQ`.
 * `Wilde.Ch11.gammaDilated_reducedRight_eq_mix` — `ω_{Z'AB} = ∑ₖ pₖ |k⟩⟨k| ⊗ |v̂ₖ⟩⟨v̂ₖ| ⊗ σₖ`;
 * `Wilde.Ch11.gammaDilated_reducedRight_vonNeumannEntropy` — `H(Z'AB)_ω = H(ZB)_τ`.
 
-Ported from the supplied upstream-Wilde source `Wilde/Ch11/RankOneMarginal.lean` (Apache-2.0) for the R50
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Ch11/RankOneMarginal.lean` (Apache-2.0) for the R50
 rebuild. The source's `Wilde.Core.mapL_rankOne_self_one_conj` is not needed by any listed declaration
 and is not ported.
 -/

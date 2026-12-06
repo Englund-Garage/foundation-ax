@@ -18,7 +18,7 @@ import QITFoundation.R50.Wilde.Core.Coding.ChannelTransport
 /-!
 # Transport identities for self-complementary channels
 
-Ported from upstream-Wilde (Apache-2.0). These two transport identities support
+Ported from the Wilde formalization (Apache-2.0). These two transport identities support
 Wilde, Quantum Information Theory (2nd ed.), §24.2. Marginal transport uses
 unitary invariance of the partial trace (Nielsen & Chuang, §2.4.3).
 -/

@@ -15,7 +15,7 @@ import Mathlib.Analysis.InnerProductSpace.TensorProduct
 /-! # Naturality of the associator in the left factor
 
 Re-bracketing commutes with an isomorphism of the leftmost system.
-Ported from the Apache-2.0 upstream-Wilde source supplied in the lane packet.
+Ported from an Apache-2.0 formalization of Wilde's text by the same author.
 -/
 
 open AxQM

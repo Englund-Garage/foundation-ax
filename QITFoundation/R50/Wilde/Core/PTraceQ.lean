@@ -8,7 +8,7 @@ import QITFoundation.Mathlib.PartialTrace
 /-!
 # Partial traces at the `QSystem` spelling
 
-Port of the upstream-Wilde (Apache-2.0) file. `LinearMap.partialTraceRight` / `partialTraceLeft` are
+Port of the the Wilde formalization (Apache-2.0) file. `LinearMap.partialTraceRight` / `partialTraceLeft` are
 stated for `E ⊗[𝕜] F` at the bare-`LinearMap` tier, while channel notions live on `(S ⊗ T).space`
 at the continuous tier. The `show` changes the ambient type by defeq (`QSystem.compose` unfolds to
 `S.space ⊗[ℂ] T.space`), and `LinearMap.toContinuousLinearMap` returns the result to the CLM tier.

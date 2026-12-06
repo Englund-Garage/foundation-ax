@@ -5,7 +5,7 @@ import QITFoundation.R50.Wilde.Ch11.Theorem11_8_1
 /-!
 # Support-aware scaling of the second relative entropy argument
 
-Ported from upstream-Wilde (Apache-2.0). Transport the Euclidean scaling identity
+Ported from the Wilde formalization (Apache-2.0). Transport the Euclidean scaling identity
 through the standard orthonormal coordinates. This is the finite support branch
 of Wilde Exercise 11.8.9, with the first scaling factor equal to one.
 -/

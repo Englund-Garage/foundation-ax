@@ -21,7 +21,7 @@ import QITFoundation.R50.Wilde.Ch13.Theorem13_3_1
 # Nonnegativity of channel coherent information
 
 Wilde, Quantum Information Theory (2nd ed.), Property 13.5.1.
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 -/
 
 namespace Wilde.Ch13

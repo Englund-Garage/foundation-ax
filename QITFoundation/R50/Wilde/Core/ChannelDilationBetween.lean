@@ -14,7 +14,7 @@ import QITFoundation.R50.Wilde.Core.Coding.CapacityBetween
 import QITFoundation.R50.Wilde.Core.IsometricExtension
 import QITFoundation.R50.Wilde.Core.PTraceQ
 
-/-! Stinespring dilations between systems, ported from the supplied upstream-Wilde source.
+/-! Stinespring dilations between systems, ported from the Apache-2.0 formalization of Wilde's text by the same author.
 The environment has one dimension per Choi Kraus index (N&C §8.2).
 -/
 

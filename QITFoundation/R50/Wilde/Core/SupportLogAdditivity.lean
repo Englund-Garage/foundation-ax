@@ -31,7 +31,7 @@ import Mathlib.Analysis.InnerProductSpace.TensorProduct
 /-!
 # Support-restricted log additivity on a tensor product
 
-Port of the upstream-Wilde shared-tier module `Wilde/Core/SupportLogAdditivity.lean` (Apache-2.0)
+Port of the the Wilde formalization shared-tier module `Wilde/Core/SupportLogAdditivity.lean` (Apache-2.0)
 onto ax-foundations and upstream Mathlib.
 
 ## What is here

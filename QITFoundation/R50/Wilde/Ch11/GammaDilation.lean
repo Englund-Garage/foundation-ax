@@ -42,7 +42,7 @@ register-flagged sum of the post-measurement operators (Wilde, *Quantum Informat
 Theorem 11.9.5; Nielsen & Chuang §2.2.8 and §8.2.3 for measurements on a factor and isometric
 extensions).
 
-Ported from the supplied upstream-Wilde source `Wilde/Ch11/GammaDilation.lean` (Apache-2.0) for the R50
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Ch11/GammaDilation.lean` (Apache-2.0) for the R50
 rebuild. `LinearMap.adjoint_coe_clm` is upstream Mathlib's `ContinuousLinearMap.adjoint_toLinearMap`.
 -/
 

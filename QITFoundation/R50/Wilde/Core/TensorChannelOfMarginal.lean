@@ -26,7 +26,7 @@ import QITFoundation.R50.Wilde.Core.TensorChannelOf
 /-!
 # The marginals of a tensor-product channel between systems
 
-Ported from the supplied upstream-Wilde source (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 
 `Tr_D ((f ⊗ g) χ) = f (Tr_B χ)` and its mirror: each factor of a product channel sees its own
 factor's marginal only, on every state and at unequal dimensions (N&C §8.2).

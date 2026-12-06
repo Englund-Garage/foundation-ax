@@ -1,6 +1,6 @@
 /-
 The complementary channel of the real amplitude-damping circuit is amplitude damping
-at the complementary parameter. Ported from the supplied upstream-Wilde source (Apache-2.0).
+at the complementary parameter. Ported from the Apache-2.0 formalization of Wilde's text by the same author.
 Reference: Wilde & Khatri, exer-AD_complement; Nielsen & Chuang, eq. 8.108.
 -/
 import QITFoundation.R50.Wilde.Core.PartialTraceLeftOperatorSum

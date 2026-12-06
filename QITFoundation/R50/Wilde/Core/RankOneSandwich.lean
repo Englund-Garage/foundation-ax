@@ -17,7 +17,7 @@ factorisation `|w⟩⟨v| ⊗ 1 = (w ⊗ ·) ∘ (⟨v| ⊗ 1)` and `Tr_E[(|v⟩
 computation behind Wilde's Exercise 11.9.7 (rank-one `Γ`): the post-measurement operator of a rank-one
 element is a product.
 
-Ported from upstream-Wilde (Apache-2.0) for the R50 rebuild of ax-foundations. Instance binders are those
+Ported from an Apache-2.0 formalization of Wilde's text by the same author. Instance binders are those
 the proofs use: none of the six statements needs `FiniteDimensional`.
 -/
 

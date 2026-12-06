@@ -43,7 +43,7 @@ Upstream Mathlib's `CStarAlgebra.span_nonneg` (span of the nonnegative elements 
 C⋆-algebra analogue of steps 3–4, but it does not normalise to unit trace, so it does not give the
 density-operator statement by itself.
 
-Ported from the supplied upstream-Wilde source `Wilde/Core/DensitySpan.lean` (Apache-2.0).
+Ported from the Apache-2.0 formalization of Wilde's text by the same author, `Wilde/Core/DensitySpan.lean` (Apache-2.0).
 -/
 
 namespace Wilde.Core
