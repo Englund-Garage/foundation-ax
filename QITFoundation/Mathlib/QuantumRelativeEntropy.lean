@@ -20,9 +20,8 @@ the order `Tr((log ρ) ρ) - Tr((log σ) ρ)` (Wilde Def. 11.8.2). In nats.
 `ℂ` these instances are found by Mathlib. The theorems below are over `ℂ`.
 
 **Off the support.** The textbook value is `+∞` when `supp ρ ⊄ supp σ`. This real-valued form gives
-a finite number there, which can even be negative: `D(I/2 ‖ |0⟩⟨0|) = -log 2`
-(`QITFoundation/Test/CheatChecks.lean`). Theorems about `D` therefore carry the support condition
-`HasSupportLE` as a hypothesis (ruling `R-relent-junk`, `docs/OWNER-DECISIONS.md` D13).
+a finite number there, which can even be negative: `D(I/2 ‖ |0⟩⟨0|) = -log 2` Theorems about `D` therefore carry the support condition
+`HasSupportLE` as a hypothesis.
 
 ## Main definitions
 

@@ -2,9 +2,8 @@
 Copyright (c) 2026 Dirk Englund and contributors.
 Released under MIT license as described in the file LICENSE.
 Written on upstream Mathlib only. Statement shapes of `Observable.propagator` follow the public
-Axiomatic-AI/AxQM library (Apache-2.0, `AxQM/Basic/API/Evolution.lean` @ 233d4116; see NOTICE and
-docs/AXQM_CORRESPONDENCE.md); no AxQM code is copied. The generator / complex-mean / Ehrenfest route
-follows downstream `QPPhotonics.Heisenberg` (same owner), so that module can import this one.
+Axiomatic-AI/AxQM library (Apache-2.0, `AxQM/Basic/API/Evolution.lean` @ 233d4116; see NOTICE); no AxQM code is copied. The generator / complex-mean / Ehrenfest route
+follows downstream `QPPhotonics.Heisenberg` (same author), so that module can import this one.
 -/
 import QITFoundation.Postulates.Observable
 import AxQM.Postulates.Evolution

@@ -63,6 +63,42 @@ theorem partialTraceLeft_map [FiniteDimensional 𝕜 E] (b : OrthonormalBasis ι
     partialTraceLeft b (TensorProduct.map f g) = trace 𝕜 E f • g :=
   partialTraceLeft_tensorMap b f g
 
+/-- `restrictRight b k` is `rid ∘ (I ⊗ ⟨b k|)`. -/
+theorem restrictRight_eq_rid_lTensor (b : OrthonormalBasis ι 𝕜 F) (k : ι) :
+    (restrictRight b k : E ⊗[𝕜] F →ₗ[𝕜] E) =
+      (TensorProduct.rid 𝕜 E).toLinearMap ∘ₗ (innerₛₗ 𝕜 (b k)).lTensor E := by
+  apply TensorProduct.ext'
+  intro x y
+  simp
+
+/-- `restrictLeft b k` is `lid ∘ (⟨b k| ⊗ I)`. -/
+theorem restrictLeft_eq_lid_rTensor (b : OrthonormalBasis ι 𝕜 E) (k : ι) :
+    (restrictLeft b k : E ⊗[𝕜] F →ₗ[𝕜] F) =
+      (TensorProduct.lid 𝕜 F).toLinearMap ∘ₗ (innerₛₗ 𝕜 (b k)).rTensor F := by
+  apply TensorProduct.ext'
+  intro x y
+  simp
+
+/-- `partialTraceRight_apply` in the `rid ∘ (I ⊗ ⟨b k|)` form. -/
+theorem partialTraceRight_apply_rid (b : OrthonormalBasis ι 𝕜 F) (f : E ⊗[𝕜] F →ₗ[𝕜] E ⊗[𝕜] F)
+    (x : E) :
+    partialTraceRight b f x =
+      ∑ k, TensorProduct.rid 𝕜 E ((innerₛₗ 𝕜 (b k)).lTensor E (f (x ⊗ₜ[𝕜] b k))) := by
+  rw [partialTraceRight_apply]
+  refine Finset.sum_congr rfl fun k _ => ?_
+  rw [restrictRight_eq_rid_lTensor]
+  rfl
+
+/-- `partialTraceLeft_apply` in the `lid ∘ (⟨b k| ⊗ I)` form. -/
+theorem partialTraceLeft_apply_lid (b : OrthonormalBasis ι 𝕜 E) (f : E ⊗[𝕜] F →ₗ[𝕜] E ⊗[𝕜] F)
+    (y : F) :
+    partialTraceLeft b f y =
+      ∑ k, TensorProduct.lid 𝕜 F ((innerₛₗ 𝕜 (b k)).rTensor F (f (b k ⊗ₜ[𝕜] y))) := by
+  rw [partialTraceLeft_apply]
+  refine Finset.sum_congr rfl fun k _ => ?_
+  rw [restrictLeft_eq_lid_rTensor]
+  rfl
+
 end Basic
 
 section Adjoint
@@ -124,6 +160,25 @@ theorem IsPositive.partialTraceLeft {f : E ⊗[𝕜] F →ₗ[𝕜] E ⊗[𝕜] 
     (b : OrthonormalBasis ι 𝕜 E) : (partialTraceLeft b f).IsPositive := by
   rw [partialTraceLeft_eq_sum_adjoint]
   exact isPositive_sum _ fun j _ => hf.adjoint_conj _
+
+/-- **Basis-free form of the partial trace over the right factor**:
+`⟪y, Tr_F f x⟫ = Tr ((⟨y| ⊗ I) ∘ f ∘ (|x⟩ ⊗ I))`, a full trace on `F`. -/
+theorem inner_partialTraceRight (b : OrthonormalBasis ι 𝕜 F) (f : E ⊗[𝕜] F →ₗ[𝕜] E ⊗[𝕜] F)
+    (x y : E) :
+    ⟪y, partialTraceRight b f x⟫_𝕜 =
+      trace 𝕜 F (adjoint (TensorProduct.mk 𝕜 E F y) ∘ₗ f ∘ₗ TensorProduct.mk 𝕜 E F x) := by
+  rw [trace_eq_sum_inner _ b, partialTraceRight_eq_sum_adjoint]
+  simp only [LinearMap.sum_apply, inner_sum, comp_apply, adjoint_inner_right,
+    flip_apply]
+
+/-- **Basis-free form of the partial trace over the left factor**. -/
+theorem inner_partialTraceLeft (b : OrthonormalBasis ι 𝕜 E) (f : E ⊗[𝕜] F →ₗ[𝕜] E ⊗[𝕜] F)
+    (x y : F) :
+    ⟪y, partialTraceLeft b f x⟫_𝕜 =
+      trace 𝕜 E (adjoint ((TensorProduct.mk 𝕜 E F).flip y) ∘ₗ f ∘ₗ (TensorProduct.mk 𝕜 E F).flip x) := by
+  rw [trace_eq_sum_inner _ b, partialTraceLeft_eq_sum_adjoint]
+  simp only [LinearMap.sum_apply, inner_sum, comp_apply, adjoint_inner_right,
+    flip_apply]
 
 /-- The partial trace over the right factor does not depend on the orthonormal basis. -/
 theorem partialTraceRight_congr_basis {ι' : Type*} [Fintype ι'] (b : OrthonormalBasis ι 𝕜 F)

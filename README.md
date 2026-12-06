@@ -16,13 +16,28 @@ formalizations:
 - **API/**: state-level entropies, trace distance and relative entropy.
 - **Bosonic/**: truncated bosonic modes (annihilation, creation and number operators, exact and
   truncated canonical commutation relations, two-mode systems).
+- **R50/Wilde/** (v0.2.0): Wilde, *Quantum Information Theory* (2nd ed.) — definitions, theorems and
+  exercises across the book (channels, Stinespring dilations, entropies, coherent information,
+  coding), on AxQMLib's postulates.
+- **R50/QA/**: Nielsen & Chuang chapters and the postulate-level API (mixtures, reduced states,
+  tensor powers) used by the Wilde layer.
+- **R50/Mathlib/**: supporting operator-theory lemmas (relative-entropy monotonicity, tensor
+  products of Hilbert spaces, ...).
+- **R50/Native/**: the photon-number (Fock) layer (number basis, entropy, thermal states, beam
+  splitter, generators, Herglotz representation; the entropy photon-number inequality itself is
+  excluded from v0.2.0), the generalized amplitude-damping channel (classical capacity `C = χ`), and
+  the channel-coding statement layer (classical capacity, HSW converse).
 
 ## Guarantees
 
 - Lean `v4.36.0`; depends only on AxQMLib (pinned commit) and the Mathlib it pins.
 - Every declaration in `QITFoundation.*` uses only Lean's three standard axioms (`propext`,
-  `Classical.choice`, `Quot.sound`). No `sorry`, no `native_decide`, no project-local `axiom`.
-  The postulates of quantum mechanics are AxQMLib structures, not Lean axioms.
+  `Classical.choice`, `Quot.sound`), except for the open statements listed in
+  `SORRY_BOUNTIES.md` (and in `openStatements` in `scripts/AxiomAudit.lean`) and the declarations
+  that use them. The audit fails on any other `sorry`, on `native_decide` and on any project-local
+  `axiom`. The postulates of quantum mechanics are AxQMLib structures, not Lean axioms.
+- `⊗` on systems, states and evolutions is AxQMLib's `infixr:70`: `A ⊗ B ⊗ C = A ⊗ (B ⊗ C)`
+  (checked in the audit script).
 - CI builds the library and runs the axiom audit `scripts/AxiomAudit.lean` on every push.
 
 ## Build
@@ -39,15 +54,16 @@ lake env lean scripts/AxiomAudit.lean
 [[require]]
 name = "QITFoundation"
 git = "https://github.com/Englund-Garage/foundation-ax"
-rev = "v0.1.0"
+rev = "v0.2.0"
 ```
 
 ## Status
 
-v0.1.0 is the core layer. Ports of the Wilde *Quantum Information Theory* layer, the bosonic
-Fock-space layer and the channel-coding layer to AxQMLib are in progress for v0.2.0. Open
-problems are listed in `SORRY_BOUNTIES.md`.
+v0.2.0 adds the Wilde, Nielsen & Chuang, supporting-Mathlib and Native layers, ported to
+AxQMLib and Lean v4.36.0. One statement is open (the HSW direct part,
+`Native.channelHolevo_le_classicalCapacity`); see `SORRY_BOUNTIES.md`. Sixteen files (the dephasing-channel exercises and the Fock entropy photon-number inequality ladder, with their dependents) are not built in v0.2.0; they are listed in `excluded/README.md`.
 
 ## Licence
 
-MIT (see `LICENSE`). See `NOTICE` for third-party credits.
+MIT (see `LICENSE`), except the portions adapted from openai/math, which remain under the
+Apache License 2.0 (see `NOTICE` and `LICENSES/Apache-2.0.txt`). See `NOTICE` for third-party credits.
