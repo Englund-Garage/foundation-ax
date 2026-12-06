@@ -11,3 +11,16 @@ This library depends on (and does not vendor):
 
 Some declarations here carry the names and statement shapes of AxQMLib declarations so that
 code written against either reads the same; no AxQMLib source is copied.
+
+Adapted third-party material (v0.2.0 Native layers):
+
+  openai/math — https://github.com/openai/math (commit 1581d4cb)
+  Copyright (c) OpenAI. Licensed under the Apache License, Version 2.0
+  (a copy is in LICENSES/Apache-2.0.txt).
+
+  Parts of the Native photon-number (QITFoundation/R50/Native/Fock/) and generalized
+  amplitude-damping (QITFoundation/R50/Native/GADC/) layers are adapted from openai/math.
+  Changes: namespaces moved from `OAI` to `Native.Fock` / `Native.GADC`, basic names replaced by
+  this library's, statements and proofs adapted to Lean v4.36.0, Mathlib and AxQMLib. Each adapted
+  file names its source module in its header. These portions remain under the Apache License 2.0;
+  the rest of the library is MIT.

@@ -38,7 +38,7 @@ state's density operator.
 
 **Units.** All entropies here are in nats (natural logarithm), as AxQMLib's statements require
 (`vonNeumannEntropy_le_log_finrank` bounds by `Real.log`). Wilde and Nielsen & Chuang use bits; a value
-in bits is the value here divided by `Real.log 2` (`docs/OWNER-DECISIONS.md` D15).
+in bits is the value here divided by `Real.log 2`.
 -/
 
 open scoped TensorProduct

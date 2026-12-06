@@ -2,7 +2,7 @@
 Copyright (c) 2026 Dirk Englund and contributors.
 Released under MIT license as described in the file LICENSE.
 Written on Mathlib and AxQMLib. The matrix-level CCR
-proofs are adapted from downstream `QPPhotonics.Fock` (same owner, MIT); the names and
+proofs are adapted from downstream `QPPhotonics.Fock` (same author, MIT); the names and
 signatures are kept so that module can import this one instead.
 -/
 import AxQM.Postulates.Composite

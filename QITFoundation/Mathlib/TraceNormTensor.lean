@@ -28,7 +28,7 @@ variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℂ E] [FiniteDim
 
 -- provenance: N&C §2.1.10 (|A| = √(A†A) is positive).
 /-- `|A|` is a positive operator. -/
-theorem isPositive_abs (A : E →L[ℂ] E) : (CFC.abs A).IsPositive :=
+theorem isPositive_cfcAbs (A : E →L[ℂ] E) : (CFC.abs A).IsPositive :=
   nonneg_iff_isPositive.mp (CFC.abs_nonneg A)
 
 -- provenance: N&C §2.1.8 (the square root of a positive operator) and Theorem 2.3 (J = √(A†A)).
@@ -50,7 +50,7 @@ theorem absoluteValue_eq_abs (A : E →L[ℂ] E) : A.absoluteValue = CFC.abs A :
   exact (CFC.sqrt_unique hsq hpos).symm
 
 -- provenance: Wilde Def. 9.1.1 / Prop. 9.1.1 (‖A‖₁ = Tr |A| = Tr √(A†A) equals the sum of the singular
--- values). Kept as a theorem by the owner's D16-amended ruling.
+-- values).
 /-- Wilde's definition of the trace norm, `‖A‖₁ = re Tr √(A†A)` with Mathlib's `CFC.abs`, for a square
 complex operator. -/
 theorem traceNorm_eq_re_trace_abs (A : E →L[ℂ] E) :
@@ -73,7 +73,7 @@ theorem abs_mapL (A : E →L[ℂ] E) (B : F →L[ℂ] F) :
     CFC.abs (TensorProduct.mapL A B) = TensorProduct.mapL (CFC.abs A) (CFC.abs B) := by
   have : CompleteSpace (E ⊗[ℂ] F) := FiniteDimensional.complete ℂ _
   have hnn : 0 ≤ TensorProduct.mapL (CFC.abs A) (CFC.abs B) :=
-    nonneg_iff_isPositive.mpr ((isPositive_abs A).mapL (isPositive_abs B))
+    nonneg_iff_isPositive.mpr ((isPositive_cfcAbs A).mapL (isPositive_cfcAbs B))
   rw [CFC.abs]
   refine CFC.sqrt_unique ?_ hnn
   rw [← TensorProduct.mapL_mul, CFC.abs_mul_abs, CFC.abs_mul_abs, star_eq_adjoint, star_eq_adjoint,

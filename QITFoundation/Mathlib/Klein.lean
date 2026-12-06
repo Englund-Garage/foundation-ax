@@ -11,7 +11,7 @@ import ToMathlib.Analysis.InnerProductSpace.QuantumRelativeEntropy
 
 `D(ρ ‖ σ) ≥ 0` for density operators under the support condition `supp ρ ⊆ supp σ` (Nielsen & Chuang,
 Theorem 11.7; Wilde, Theorem 11.8.2). Without the support condition the real-valued `D` can be
-negative (`docs/OWNER-DECISIONS.md` D13), so the hypothesis is necessary.
+negative, so the hypothesis is necessary.
 
 The three statements (`IsDensityOp.quantumRelativeEntropy_nonneg_of_hasSupportLE`,
 `IsDensityOp.quantumRelativeEntropy_nonneg` and `IsDensityOp.quantumRelativeEntropy_nonneg_of_generalizedKlein`)
