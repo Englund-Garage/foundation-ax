@@ -1,0 +1,13 @@
+foundation-ax
+Copyright (c) 2026 Dirk Englund and contributors. Released under the MIT licence (see LICENSE).
+
+This library depends on (and does not vendor):
+
+  AxQMLib — https://github.com/Axiomatic-AI/AxQMLib
+  Copyright (c) 2026 Axiomatic_AI. Licensed under the Apache License, Version 2.0.
+
+  Mathlib — https://github.com/leanprover-community/mathlib4
+  Licensed under the Apache License, Version 2.0.
+
+Some declarations here carry the names and statement shapes of AxQMLib declarations so that
+code written against either reads the same; no AxQMLib source is copied.

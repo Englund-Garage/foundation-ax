@@ -1,0 +1,19 @@
+name = "QITFoundation"
+version = "0.1.0"
+defaultTargets = ["QITFoundation"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "axqm"
+git = "https://github.com/Axiomatic-AI/AxQMLib"
+# AxQMLib main, 2026-11-24 (public, Apache-2.0); brings Mathlib 8b36beaa (Lean v4.36.0)
+rev = "1bc3602193961227cad4f5fd3ae794fb584c05b6"
+
+[[lean_lib]]
+name = "QITFoundation"
+
+
