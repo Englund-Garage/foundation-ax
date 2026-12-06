@@ -31,7 +31,7 @@ isomorphism `e ⊗ e` permutes those inputs (`PureState.congr`), and the state c
 invariant under `e ⊗ e` (`Wilde.Core.Coding.coherentInfoOfState_congr_tmul`), so the candidate set,
 hence its supremum, is unchanged.
 
-Only the declarations the R50 packet lists are ported; the mutual-information twins of the
+Only the declarations the original lists are ported; the mutual-information twins of the
 original file are not needed by it.
 -/
 

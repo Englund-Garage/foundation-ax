@@ -16,7 +16,7 @@ import QITFoundation.Mathlib.DensityOperatorOps
 import QITFoundation.R50.Wilde.Core.ChannelAmpliation
 import QITFoundation.R50.Wilde.Core.IsometricExtension
 
-/-! Reference extension of channels, ported from the supplied Apache-2.0
+/-! Reference extension of channels, ported from the Apache-2.0
 Wilde.Core.TensorChannelRef source. -/
 open scoped InnerProductSpace ComplexOrder
 open ContinuousLinearMap TensorProduct

@@ -1,6 +1,6 @@
 /-
 BLOCKED: The imported Exercise11_25 theorem supplies the required inequality
-through relative-entropy monotonicity, not the packet's required SSA derivation.
+through relative-entropy monotonicity, not the original's required SSA derivation.
 The wrapper below preserves the exact original statement and proof, but does not
 certify that derivation requirement.
 
@@ -26,7 +26,7 @@ import QITFoundation.Mathlib.DensityOperatorOps
 
 This wrapper reuses the local Nielsen–Chuang Exercise 11.25 theorem.
 That theorem currently proves the inequality using relative-entropy monotonicity;
-this wrapper does not assert the SSA proof route described in the source packet.
+this wrapper does not assert the SSA proof route described in the original source.
 -/
 
 namespace Wilde.Ch11

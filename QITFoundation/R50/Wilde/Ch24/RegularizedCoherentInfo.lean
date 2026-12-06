@@ -49,7 +49,7 @@ The transport layer (`transportMap`, `isChannel_transportMap`, the product-trans
 the coherent information) lives in `Wilde/Core/Coding/ChannelTransport.lean` and
 `Wilde/Ch13/InfoTransport.lean`; what stays here is stated on Chapter 13 objects.
 
-Only the declarations the R50 packet lists are ported; the original's joint non-vacuity example at
+Only the declarations the original lists are ported; the original's joint non-vacuity example at
 the identity channel (Stage F) is not needed by it.
 -/
 

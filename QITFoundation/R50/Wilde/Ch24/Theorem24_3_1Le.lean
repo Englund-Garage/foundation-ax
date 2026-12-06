@@ -108,7 +108,7 @@ information bound; data processing removes the decoder and the encoder's referen
 bounded by `Q(N^{⊗m})` (`coherentInfoOfState_channelOnConditioner_overall_le`). Dividing by `m` and
 passing to the limit gives `theorem24_3_1_le`.
 
-Only the declarations the R50 packet lists are ported (plus the one helper they need); the source's
+Only the declarations the original lists are ported (plus the one helper they need); the source's
 `theorem24_3_1_book` `Prop` is not needed by them. The DIRECT half (`≥`) is not proved here and is
 not claimed.
 -/

@@ -37,7 +37,7 @@ Information Theory*, §4.6.3 (isometric and unitary channels), Definition 11.5.1
 * Stage E: the block tower `E^{⊗1}` is `E` transported along the one-factor collapse
   `QSystem.tensorPowOne` (`blockChannel_one`).
 
-Only the declarations the R50 packet lists are ported; the mutual-information and Holevo stages of
+Only the declarations the original lists are ported; the mutual-information and Holevo stages of
 the original file are not needed by it.
 
 Adaptation to ax-foundations: `isChannel_transportMap` and `blockChannel_one` are read off the

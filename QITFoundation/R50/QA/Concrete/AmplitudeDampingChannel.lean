@@ -34,7 +34,7 @@ noncomputable section
 namespace AxQM.Concrete
 
 -- One binder block in the original order, so that every declaration carries its instance binders
--- in the packet's order (`[FiniteDimensional ℂ H] [CompleteSpace H]` before `b`); the basis-action
+-- in the the original's order (`[FiniteDimensional ℂ H] [CompleteSpace H]` before `b`); the basis-action
 -- lemmas, which hold without them, `omit` the two finite-dimensionality binders.
 variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H]
   [CompleteSpace H] (b : OrthonormalBasis (Fin 2) ℂ H)
