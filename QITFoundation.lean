@@ -20,6 +20,7 @@ import QITFoundation.R50.Mathlib.LinearAlgebra.Multilinear.Basic
 import QITFoundation.R50.Mathlib.Topology.Algebra.UniformMulAction
 import QITFoundation.R50.Native.Coding.ClassicalCapacity
 import QITFoundation.R50.Native.Coding.Converse
+import QITFoundation.R50.Native.Coding.HSWDirect
 import QITFoundation.R50.Native.Coding.HolevoBlock
 import QITFoundation.R50.Native.Fock.Basic
 import QITFoundation.R50.Native.Fock.Beam

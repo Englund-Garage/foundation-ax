@@ -1,8 +1,8 @@
 /- Copyright (c) 2026 Dirk Englund. Released under the MIT licence (see LICENSE).
 Native statement layer: channel Holevo information and the operational
 unassisted classical capacity on QITFoundation's own `State` / `IsChannel` / `blockChannel`.
-Definitions are sorry-free; the HSW direct part is an open statement (see SORRY_BOUNTIES.md; the
-converse is proved in `Native/Coding/Converse.lean`).
+Definitions are sorry-free; the HSW direct part is proved in `Native/Coding/HSWDirect.lean` and the
+converse under additivity in `Native/Coding/Converse.lean`).
 Literature: Holevo 1998, Schumacher–Westmoreland 1997 (HSW); Wilde, QIT 2nd ed., Ch. 20. -/
 import AxQM.Core.HolevoChi
 import AxQM.Postulates.API.ArakiLiebEqualityConditions
@@ -94,10 +94,8 @@ def classicalCapacity (E : State S → State S) (hE : IsChannel E) : ℝ :=
 
 /-! ## Generic coding theorems -/
 
-/-- HSW direct part: the one-shot Holevo information is achievable (Wilde Thm 20.3.1, `≥`). -/
-theorem channelHolevo_le_classicalCapacity (E : State S → State S) (hE : IsChannel E) :
-    channelHolevo E ≤ classicalCapacity E hE := by
-  sorry
+-- The HSW direct part `channelHolevo_le_classicalCapacity` (one-shot Holevo information is
+-- achievable) is proved in `Native/Coding/HSWDirect.lean` from AxQMLib's product-state HSW theorem.
 
 -- `classicalCapacity_le_channelHolevo_of_additive` (HSW converse under additivity) is proved
 -- in `Native/Coding/Converse.lean`.
