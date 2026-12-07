@@ -1,0 +1,92 @@
+QITFoundation.Native.Bridge.PureState.IsProduct_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.dilatedJoint_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.dilatedJoint_toState_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.exists_evolution_tmul_id_evolvePure_eq_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.isProduct_iff_isPure_reducedLeft_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.isProduct_iff_isPure_reducedRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.isProduct_iff_schmidtNumber_eq_one_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.schmidtNumber_eq_rank_reducedLeft_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.PureState.schmidtNumber_eq_rank_reducedRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.abs_vonNeumannEntropy_sub_le_fannes_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.abs_vonNeumannEntropy_sub_le_fannes_weak_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.coherentInfoComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.coherentInfoComp_le_vonNeumannEntropy_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.coherentInfoOfState_dilatedChannelOnRight_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.coherentInfo_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.coherentInfo_le_vonNeumannEntropy_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.condVonNeumannEntropy_concave_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.conditioning_reduces_vonNeumannEntropy'_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.crossEnvEntropy_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.crossEnvEntropy_le_vonNeumannEntropy_add_entropyExchange_dilatedChannel_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilatedChannel.eq_1_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilatedChannelComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilatedChannelOnRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilatedChannel_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilatedJoint_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.dilationEnv_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchangeComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchangeComp_le_entropyExchange_add_entropyExchange_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchangeComp_le_vonNeumannEntropy_add_dilatedChannelComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_dilatedChannel_le_crossEnvEntropy_add_vonNeumannEntropy_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_dilatedChannel_le_entropyExchange_add_entropyExchangeComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_dilatedChannel_le_vonNeumannEntropy_add_dilatedChannelComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_eq_vonNeumannEntropy_dilationEnv_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_le_entropyExchangeComp_add_entropyExchange_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.entropyExchange_le_vonNeumannEntropy_add_dilatedChannel_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.eq_of_isPure_mix_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.eq_tmul_of_isPure_reducedLeft_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.eq_tmul_of_isPure_reducedRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoCQState_congr_assoc_reducedLeft_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoChi_dilatedChannel_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoChi_measState_eq_mutualInfo_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoChi_measState_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoChi_reducedLeft_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.holevoChi_reducedRight_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.isGreatest_norm_overlap_purification_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.isPure_of_vonNeumannEntropy_eq_zero_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.reducedLeft_dilatedChannelOnRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.reducedLeft_dilatedJoint_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.reducedRight_dilatedChannelOnRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.reducedRight_dilatedJoint_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.tendsto_vonNeumannEntropy_of_tendsto_traceDistance_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.traceDistance_mix_jointly_convex_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.traceDistance_mix_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_add_le_add'_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_dilatedChannel_le_dilatedChannelComp_add_entropyExchange_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_dilatedJoint_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_eq_reducedLeft_of_isPure_reducedRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_eq_zero_iff_isPure_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_eq_zero_of_isPure_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_le_crossEnvEntropy_add_entropyExchange_dilatedChannel_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_le_dilatedChannelComp_add_entropyExchangeComp_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_le_dilatedChannel_add_entropyExchange_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_le_reducedLeft_add_reducedRight_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_mix_le'_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_reducedLeft_reducedLeft_dilatedJointReshape_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_reducedLeft_reducedRight_dilatedJointReshape_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_reducedLeft_sub_reducedRight_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannEntropy_reducedRight_sub_reducedLeft_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannMutualInfo_dilatedChannelOnRight_le_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannMutualInfo_le_of_discard'_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.State.vonNeumannMutualInfo_nonneg_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.holevoBound_of_chi_monotone_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.isPure_reducedLeft_toState_tmul_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.isPure_reducedRight_toState_tmul_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.reducedLeft_toState_tmul_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+QITFoundation.Native.Bridge.reducedRight_toState_tmul_bridge | axioms [propext, Classical.choice, Quot.sound] | ok
+bridge axioms: 77 lemmas; violations: 0
+bridge_value_eq QITFoundation.Native.PureState.IsProduct = AxQM.PureState.IsProduct : true
+bridge_value_eq QITFoundation.Native.PureState.dilatedJoint = AxQM.PureState.dilatedJoint : true
+bridge_value_eq QITFoundation.Native.State.coherentInfo = AxQM.State.coherentInfo : true
+bridge_value_eq QITFoundation.Native.State.coherentInfoComp = AxQM.State.coherentInfoComp : true
+bridge_value_eq QITFoundation.Native.State.crossEnvEntropy = AxQM.State.crossEnvEntropy : true
+bridge_value_eq QITFoundation.Native.State.dilatedChannel = AxQM.State.dilatedChannel : true
+bridge_value_eq QITFoundation.Native.State.dilatedChannelComp = AxQM.State.dilatedChannelComp : true
+bridge_value_eq QITFoundation.Native.State.dilatedChannelOnRight = AxQM.State.dilatedChannelOnRight : true
+bridge_value_eq QITFoundation.Native.State.dilatedJoint = AxQM.State.dilatedJoint : true
+bridge_value_eq QITFoundation.Native.State.dilationEnv = AxQM.State.dilationEnv : true
+bridge_value_eq QITFoundation.Native.State.entropyExchange = AxQM.State.entropyExchange : true
+bridge_value_eq QITFoundation.Native.State.entropyExchangeComp = AxQM.State.entropyExchangeComp : true
+bridge_value_eq: 12 native defs compared; not definitionally equal: 0
+bridge: OK

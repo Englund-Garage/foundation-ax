@@ -17,3 +17,11 @@ rev = "1bc3602193961227cad4f5fd3ae794fb584c05b6"
 name = "QITFoundation"
 
 
+
+[[lean_lib]]
+name = "QITFoundationNative"
+roots = ["QITFoundation.Native.NC"]
+
+[[lean_lib]]
+name = "QITFoundationNativeBridge"
+roots = ["QITFoundation.Native.Bridge.NC"]
