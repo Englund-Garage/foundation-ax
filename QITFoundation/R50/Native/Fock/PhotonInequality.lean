@@ -58,6 +58,12 @@ theorem continuous_oneModeBeamCoefficient (k e a b : ℕ) :
   unfold bs1
   split_ifs
   · apply continuous_const.mul
+    change Continuous fun η => ∑ p ∈ Finset.range (a + 1),
+      ∑ q ∈ Finset.range (b + 1),
+        if p + q = k then
+          (a.choose p : ℝ) * (b.choose q : ℝ) * Real.sqrt η ^ p *
+            (-Real.sqrt (1 - η)) ^ (a - p) * Real.sqrt (1 - η) ^ q * Real.sqrt η ^ (b - q)
+        else 0
     apply continuous_finsetSum
     intro p _hp
     apply continuous_finsetSum

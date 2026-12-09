@@ -86,21 +86,33 @@ theorem rotAxisGate_zero_evolve (n : Fin 3 → ℝ) (ρ : State qubit) : (rotAxi
     rw [rotAxisGate_op, Concrete.rotAxis_zero, map_one, Evolution.id_op]; rfl
   rw [h, Evolution.evolve_id]
 
-set_option maxHeartbeats 1000000 in
+theorem pauliChannel_apply_op (w : Fin 4 → ℝ) (hw : ∀ i, 0 ≤ w i) (hs : ∑ i, w i = 1)
+    (σ : State qubit) :
+    ((pauliChannel w hw hs).apply σ).op =
+      ∑ i : Fin 4, (w i : ℂ) • ((pauliChannelUnitary i).evolve σ).op := by
+  rw [RandomUnitaryChannel.apply_eq_mix, State.mix_op]
+  rfl
+
+theorem pauliChannelUnitary_zero_evolve (σ : State qubit) :
+    (pauliChannelUnitary 0).evolve σ = σ := by
+  rw [show pauliChannelUnitary 0 = rotAxisGate ![1, 0, 0] 0 from rfl, rotAxisGate_zero_evolve]
+
+theorem sum_fin_four_eq_zero_add_three {M : Type*} [AddCommMonoid M] (f : Fin 4 → M)
+    (h1 : f 1 = 0) (h2 : f 2 = 0) : ∑ i : Fin 4, f i = f 0 + f 3 := by
+  rw [Fin.sum_univ_four, h1, h2, add_zero, add_zero]
+
 theorem dephasingChannelBook_eq_mix (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (σ : State qubit) :
     dephasingChannelBook p hp0 hp1 σ
       = State.mix (dephasingWeights p) (dephasingWeights_nonneg hp0 hp1) (dephasingWeights_sum p)
           ![σ, dephasingUnitary.evolve σ] := by
-  unfold dephasingChannelBook
-  rw [RandomUnitaryChannel.apply_eq_mix]
   apply State.ext
-  rw [State.mix_op, State.mix_op]
-  simp only [pauliChannel]
-  erw [Fin.sum_univ_four, Fin.sum_univ_two]
+  rw [dephasingChannelBook, pauliChannel_apply_op, State.mix_op, Fin.sum_univ_two]
+  rw [sum_fin_four_eq_zero_add_three _
+    (by simp [Wilde.Ch04.dephasingProb])
+    (by simp [Wilde.Ch04.dephasingProb])]
   simp only [Wilde.Ch04.dephasingProb, dephasingWeights, dephasingUnitary,
-    Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons, Matrix.cons_val_two, Matrix.tail_cons,
-    Matrix.cons_val_three, Complex.ofReal_zero, zero_smul, add_zero]
-  rw [show pauliChannelUnitary 0 = rotAxisGate ![1, 0, 0] 0 from rfl, rotAxisGate_zero_evolve]
+    Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.head_cons,
+    Matrix.tail_cons, Matrix.cons_val_three, pauliChannelUnitary_zero_evolve]
 
 noncomputable def dephasingMix (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (ρ : State (qubit ⊗ qubit)) :
     State (qubit ⊗ qubit) :=

@@ -229,7 +229,7 @@ theorem diagonal_formula {r : ℝ} (hr : 0 < r)
   have hall (m : ℕ) : ∀ p : J → ℕ, (∑ j, p j) = m →
       M p p = (r/(r+1))^m • M 0 0 := by
     induction m using Nat.strong_induction_on with
-    | h m ih =>
+    | ind m ih =>
       intro p hp
       by_cases hzero : p = 0
       · subst p

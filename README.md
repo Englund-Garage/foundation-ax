@@ -24,9 +24,10 @@ formalizations:
 - **R50/Mathlib/**: supporting operator-theory lemmas (relative-entropy monotonicity, tensor
   products of Hilbert spaces, ...).
 - **R50/Native/**: the photon-number (Fock) layer (number basis, entropy, thermal states, beam
-  splitter, generators, Herglotz representation; the entropy photon-number inequality itself is
-  excluded from v0.2.0), the generalized amplitude-damping channel (classical capacity `C = χ`), and
-  the channel-coding statement layer (classical capacity, HSW direct and converse).
+  splitter, generators, Herglotz representation, and the entropy photon-number inequality `EPnI`
+  with thermal-attenuator minimum output entropy), the generalized amplitude-damping channel
+  (classical capacity `C = χ`), and the channel-coding statement layer (classical capacity, HSW
+  direct and converse).
 
 ## Guarantees
 
@@ -62,7 +63,9 @@ rev = "v0.2.0"
 v0.2.0 adds the Wilde, Nielsen & Chuang, supporting-Mathlib and Native layers, ported to
 AxQMLib and Lean v4.36.0. No statements are open: the HSW direct part
 (`Native.channelHolevo_le_classicalCapacity`) is proved in-place in
-`QITFoundation/R50/Native/Coding/ClassicalCapacity.lean` (see `SORRY_BOUNTIES.md`). Sixteen files (the dephasing-channel exercises and the Fock entropy photon-number inequality ladder, with their dependents) are not built in v0.2.0; they are listed in `excluded/README.md`.
+`QITFoundation/R50/Native/Coding/ClassicalCapacity.lean` (see `SORRY_BOUNTIES.md`). All sixteen
+previously excluded files (the Wilde dephasing-channel exercises and the Fock entropy photon-number
+inequality ladder) are restored and built in `QITFoundation`.
 
 ## Licence
 
