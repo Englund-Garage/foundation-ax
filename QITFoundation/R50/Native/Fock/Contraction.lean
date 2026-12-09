@@ -701,6 +701,18 @@ def normalizedSlices (η θ : ℝ) (hη : η ∈ Set.Icc 0 1) (hθ : θ ∈ Set.
   ![((S 0).normalize (lam 0)).comp (rawFirstSliceLM η θ hη hθ σ τ),
     ((S 1).normalize (lam 1)).comp (rawSecondSliceLM η θ hη hθ ρ τ)]
 
+@[simp] theorem normalizedSlices_zero (η θ : ℝ) (hη : η ∈ Set.Icc 0 1) (hθ : θ ∈ Set.Icc 0 1)
+    (ρ σ τ : FState n) (S : Fin 2 → Space (FockSpace n)) (lam : Fin 2 → ℝ)
+    (Z : FockSpace n →L[ℂ] FockSpace n) :
+    normalizedSlices η θ hη hθ ρ σ τ S lam 0 Z =
+      (S 0).normalize (lam 0) (rawFirstSlice η θ hη hθ σ τ Z) := rfl
+
+@[simp] theorem normalizedSlices_one (η θ : ℝ) (hη : η ∈ Set.Icc 0 1) (hθ : θ ∈ Set.Icc 0 1)
+    (ρ σ τ : FState n) (S : Fin 2 → Space (FockSpace n)) (lam : Fin 2 → ℝ)
+    (Z : FockSpace n →L[ℂ] FockSpace n) :
+    normalizedSlices η θ hη hθ ρ σ τ S lam 1 Z =
+      (S 1).normalize (lam 1) (rawSecondSlice η θ hη hθ ρ τ Z) := rfl
+
 theorem physical_diagram_arithmetic (η θ κ : ℝ)
     (hη : η ∈ Set.Icc 0 1) (hθ : θ ∈ Set.Icc 0 1) (hκ : κ ∈ Set.Icc 0 1)
     (ρ σ τ ω : FState n) (S₀ : Space (FockSpace n)) (S : Fin 2 → Space (FockSpace n))
@@ -888,9 +900,13 @@ theorem physical_thermal_contraction (η θ κ ε : ℝ)
       (1-κ)*(S i).pquad (fun _ => 1) (normalizedSlices η θ hη hθ ρ σ τ S lam i Z) ≤
         (1+ε)*S₀.pquad (fun _ => 1) Z := by
     intro i U hU
-    fin_cases i
-    · exact (S 0).normalized_hessian S₀ (hlam 0) hκ1 _ U (hh₁ U hU)
-    · exact (S 1).normalized_hessian S₀ (hlam 1) hκ1 _ U (hh₂ U hU)
+    match i with
+    | 0 =>
+      rw [normalizedSlices_zero]
+      exact (S 0).normalized_hessian S₀ (hlam 0) hκ1 _ U (hh₁ U hU)
+    | 1 =>
+      rw [normalizedSlices_one]
+      exact (S 1).normalized_hessian S₀ (hlam 1) hκ1 _ U (hh₂ U hU)
   have hc := diagram_reference S₀ S lam (fun i => (hlam i).le) κ ε hκ.2
     (normalizedSlices η θ hη hθ ρ σ τ S lam) hh hr hs
   have ht := diagram_thermal S₀ S (fun i => (1-κ)*lam i)

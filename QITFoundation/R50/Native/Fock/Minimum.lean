@@ -430,10 +430,9 @@ theorem physical_lowerEnergy (η : ℝ) (hη : η ∈ Set.Icc 0 1)
   let yb := fun i => inverseWeight 3 (Y.vector i)
   have hxl := CrossEnsemble.applied_summable X.summable (sandwich 0 3 (by omega) j)
   have hyl := CrossEnsemble.applied_summable Y.summable (sandwich 0 3 (by omega) j)
-  have hmY : HasSum (fun i => inner ℂ (yb i) (yl i)) (conj (Y.weakMean s j)) := by
-    convert! (Y.weakMean_hasSum s j).mapL Complex.conjCLE.toContinuousLinearMap using 1
-    ext i
-    exact (inner_conj_symm _ _).symm
+  have hmY : HasSum (fun i => inner ℂ (yb i) (yl i)) (conj (Y.weakMean s j)) :=
+    ((Y.weakMean_hasSum s j).mapL Complex.conjCLE.toContinuousLinearMap).congr_fun fun i =>
+      (inner_conj_symm _ _).symm
   have hxy := tensorFamily_inner xl xb yb yl hxl X.normalized.summable
     Y.normalized.summable hyl (X.weakMean r j) (conj (Y.weakMean s j))
     (X.weakMean_hasSum r j) hmY
@@ -452,8 +451,7 @@ theorem physical_lowerEnergy (η : ℝ) (hη : η ∈ Set.Icc 0 1)
     X.normalized Y.normalized X.density Y.density T.density
   have ho := output_lower_square j v T.vector hv T.summable he
   change (∑' i, ‖sandwich 0 3 (by omega) j (T.vector i)‖^2)=_
-  rw [← ho]
-  convert! hh.tsum_eq using 1
+  rw [← ho, ← hh.tsum_eq]
   apply tsum_congr
   intro ij
   dsimp [v]
@@ -502,16 +500,17 @@ theorem centeredEnergy_lowerEnergy (t : ℝ) (ht : 0<t) :
   rw [← he.tsum_eq]
   apply tsum_congr
   intro i
-  congr 2
+  refine congrArg (fun v : FockSpace n => ‖v‖ ^ 2) ?_
   simp only [centeredLadder,Bool.false_eq_true,↓reduceIte,ContinuousLinearMap.comp_apply,
-    sub_apply,smul_apply,lowering]
+    sub_apply,smul_apply]
   have hu : inverseWeight 1 (inverseWeight 2 (G.spectralColumns i))=inverseWeight 3 (G.spectralColumns i) := by
     change (inverseWeight 1 ∘L inverseWeight 2) (G.spectralColumns i)=_
     rw [← inverseWeight_add]
-  rw [hu]
-  congr 1
-  exact congrArg (fun A : FockSpace n →L[ℂ] FockSpace n => A (G.spectralColumns i))
-    (sandwich_right_inverse 0 1 2 (by omega) j).symm
+  have hl : lowering j (inverseWeight 2 (G.spectralColumns i)) =
+      sandwich 0 3 (by omega) j (G.spectralColumns i) :=
+    congrArg (fun A : FockSpace n →L[ℂ] FockSpace n => A (G.spectralColumns i))
+      (sandwich_right_inverse 0 1 2 (by omega) j).symm
+  rw [hu, hl]
 end EntropyPhotonNumber.SpectralLogData
 
 namespace Annihilation

@@ -322,7 +322,8 @@ theorem number_tail_mass_le {n K : ℕ} (p : (Fin n → ℕ) → ℝ)
       intro k
       change p k * (K + 1) ≤ (∑ j, ((k : Fin n → ℕ) j : ℝ)) * p k
       nlinarith [numberBox_compl_weight k.property, hp k]
-    _ ≤ _ := Summable.tsum_subtype_le _ _ (fun k => mul_nonneg
+    _ ≤ _ := Summable.tsum_subtype_le (fun k => (∑ j, (k j : ℝ)) * p k)
+      {k | k ∉ numberBox n K} (fun k => mul_nonneg
       (Finset.sum_nonneg (fun _ _ => Nat.cast_nonneg _)) (hp k)) hE
 
 theorem entropy_tail_le_modulus {n : ℕ} (p : (Fin n → ℕ) → ℝ)
@@ -346,14 +347,15 @@ theorem entropy_tail_le_modulus {n : ℕ} (p : (Fin n → ℕ) → ℝ)
       exact mul_nonneg (Finset.sum_nonneg (fun _ _ => Nat.cast_nonneg _)) (hp k)
     · exact le_refl _
   have haq : (∑' k, a k) = ∑' k : {k // k ∉ s}, p k := by
-    convert (tsum_subtype {k | k ∉ s} p).symm using 1
-    · congr 1; ext k; simp [a, Set.indicator_apply]
-    · rfl
+    rw [show a = ({k | k ∉ s} : Set (Fin n → ℕ)).indicator p by
+      ext k; simp [a, Set.indicator_apply]]
+    exact (tsum_subtype {k | k ∉ s} p).symm
   have haentropy : (∑' k, Real.negMulLog (a k)) =
       ∑' k : {k // k ∉ s}, Real.negMulLog (p k) := by
-    convert (tsum_subtype {k | k ∉ s} (fun k => Real.negMulLog (p k))).symm using 1
-    · congr 1; ext k; by_cases hk : k ∈ s <;> simp [a, hk]
-    · rfl
+    rw [show (fun k => Real.negMulLog (a k)) =
+        ({k | k ∉ s} : Set (Fin n → ℕ)).indicator (fun k => Real.negMulLog (p k)) by
+      ext k; by_cases hk : k ∈ s <;> simp [a, hk]]
+    exact (tsum_subtype {k | k ∉ s} (fun k => Real.negMulLog (p k))).symm
   have hh := (entropy_small_mass_bound a ha hau has.hasSum hae).2
   rw [haq, haentropy] at hh
   apply hh.trans
@@ -1010,7 +1012,7 @@ theorem tendsto_operator {l : Filter A} {v : A → I → E} {w : I → E} {s : �
   · intro i
     have hc : Continuous (fun x : E => InnerProductSpace.rankOne ℂ x x) := by
       simp only [InnerProductSpace.rankOne_def]
-      exact ((ContinuousLinearMap.smulRightL ℂ E E).continuous.comp
+      exact ((ContinuousLinearMap.smulRightL ℂ ℂ ℂ E E).continuous.comp
         (innerSL ℂ).continuous).clm_apply continuous_id
     exact (hc.tendsto _).comp (hvw i)
 
