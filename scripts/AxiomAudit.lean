@@ -28,7 +28,7 @@ end TensorGrouping
 
 /-- The open statements (see `SORRY_BOUNTIES.md`): the only declarations allowed to contain `sorry`. -/
 def openStatements : List Lean.Name :=
-  [`Native.channelHolevo_le_classicalCapacity]
+  []
 
 open Lean Meta in
 /-- The nearest non-internal ancestor of an auxiliary declaration name. -/
